@@ -1,0 +1,163 @@
+{
+    "type": "Collection",
+    "id": "IMD/RAINFALL",
+    "stac_version": "1.1.0",
+    "description": "The India Meteorological Department (IMD) Daily Gridded Rainfall dataset\nprovides daily accumulated rainfall at 0.25 x 0.25 degree spatial\nresolution over the Indian mainland from 1901 onwards. Each daily value\nrepresents a 24-hour accumulation from 08:30 IST (03:00 UTC) on the day\npreceding the asset ID date (YYYYMMDD) to 08:30 IST (03:00 UTC) on the\nasset ID date; accordingly, assets have a start time of 03:00 UTC on the\npreceding day. The dataset is developed and maintained by IMD Climate\nResearch and Services (CRS), Pune, for monsoon variability studies, drought\nand flood monitoring, hydrological modeling, and long-term climate trend\nanalysis.\n\nDaily rainfall grids are generated from quality-controlled observations\ncollected across a nationwide archive of up to 6,955 rain gauge stations\nmaintained by IMD, state governments, and partner agencies. Station records\nundergo multi-stage quality control checks before being interpolated onto a\nregular 0.25 x 0.25 degree latitude-longitude grid using Shepard's (1968)\ninverse distance weighted (IDW) interpolation scheme, which accounts for\nboth radial distance and directional clustering of nearby stations.\n\nUsers should note that the number of active reporting rain gauge stations\nvaries over the historical record, and station density is lower in complex\nhigh-altitude terrain such as the northern Himalayas, which can increase\ninterpolation uncertainty in data-sparse areas. Grid cells outside the\nIndian mainland land mask are masked out. Additional documentation is\navailable on the\n[IMD Pune Gridded Data Portal](https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html).\n",
+    "links": [
+        {
+            "rel": "root",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+            "type": "application/json",
+            "title": "Google Earth Engine Catalog"
+        },
+        {
+            "rel": "related",
+            "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/IMD/IMD_RAINFALL",
+            "type": "text/html",
+            "title": "Run the example for IMD/RAINFALL in the Earth Engine Code Editor",
+            "code": "JavaScript"
+        },
+        {
+            "rel": "preview",
+            "href": "https://developers.google.com/earth-engine/datasets/images/IMD/IMD_RAINFALL_sample.png",
+            "type": "image/png"
+        },
+        {
+            "rel": "license",
+            "href": "https://developers.google.com/earth-engine/datasets/catalog/IMD_RAINFALL#terms-of-use",
+            "type": "text/html"
+        },
+        {
+            "rel": "source",
+            "href": "https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html"
+        },
+        {
+            "rel": "cite-as",
+            "href": "https://doi.org/10.54302/mausam.v65i1.851"
+        },
+        {
+            "rel": "self",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/IMD/IMD_RAINFALL.json",
+            "type": "application/json"
+        },
+        {
+            "rel": "parent",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/IMD/catalog.json",
+            "type": "application/json",
+            "title": "IMD"
+        }
+    ],
+    "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+    ],
+    "gee:categories": [
+        "precipitation"
+    ],
+    "gee:interval": {
+        "interval": 1,
+        "type": "cadence",
+        "unit": "day"
+    },
+    "gee:terms_of_use": "This dataset is provided by the\n[India Meteorological Department (IMD), Climate Research and Services, Pune](https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html).\nPer IMD terms, reproducing the material for commercial purposes is not\npermitted unless permission is obtained from the competent authority. This\ndataset is only available in Earth Engine for non-commercial users, who\nshould acknowledge the India Meteorological Department (IMD) and cite Pai et\nal. (2014) in publications and derived works.\n\nDisclaimer from IMD: Although every care has been taken in preparing and\ntesting the data set, India Meteorological Department cannot guarantee that\nthe data are correct in all circumstances. India Meteorological Department\nalso does not accept any liability whatsoever for any error or omission in\nthe data, or for any loss or damage arising from its use.\n",
+    "gee:type": "image_collection",
+    "gee:unusual_terms_of_use": true,
+    "sci:citation": "Pai, D.S., Latha Sridhar, Rajeevan, M., Sreejith, O.P., Satbhai, N.S. and\nMukhopadhyay, B., 2014: Development of a new high spatial resolution\n(0.25x0.25 degree) Long period (1901-2010) daily gridded rainfall data set\nover India and its comparison with existing data sets over the region.\nMAUSAM, 65, 1, 1-18.\n[doi:10.54302/mausam.v65i1.851](https://doi.org/10.54302/mausam.v65i1.851)\n",
+    "sci:doi": "10.54302/mausam.v65i1.851",
+    "gee:status": "ready",
+    "title": "IMD: Daily Gridded Rainfall Over India (0.25 Degree)",
+    "extent": {
+        "spatial": {
+            "bbox": [
+                [
+                    66.375,
+                    6.375,
+                    100.125,
+                    38.625
+                ]
+            ]
+        },
+        "temporal": {
+            "interval": [
+                [
+                    "1900-12-31T03:00:00Z",
+                    "2025-12-30T03:00:00Z"
+                ]
+            ]
+        }
+    },
+    "license": "proprietary_non_commercial",
+    "keywords": [
+        "climate",
+        "daily",
+        "geophysical",
+        "precipitation",
+        "weather"
+    ],
+    "providers": [
+        {
+            "name": "India Meteorological Department (IMD)",
+            "roles": [
+                "licensor",
+                "producer"
+            ],
+            "url": "https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html"
+        },
+        {
+            "name": "Google Earth Engine",
+            "roles": [
+                "host"
+            ],
+            "url": "https://developers.google.com/earth-engine/datasets/catalog/IMD_RAINFALL"
+        }
+    ],
+    "summaries": {
+        "eo:bands": [
+            {
+                "description": "Daily 24-hour accumulated rainfall ending at 08:30 IST (03:00 UTC)",
+                "gee:units": "mm",
+                "name": "rainfall",
+                "gsd": [
+                    27830
+                ]
+            }
+        ],
+        "gee:visualizations": [
+            {
+                "display_name": "Daily Rainfall (mm)",
+                "image_visualization": {
+                    "band_vis": {
+                        "bands": [
+                            "rainfall"
+                        ],
+                        "max": [
+                            50
+                        ],
+                        "min": [
+                            0
+                        ],
+                        "palette": [
+                            "ffffcc",
+                            "a1dab4",
+                            "41b6c4",
+                            "2c7fb8",
+                            "253494"
+                        ]
+                    }
+                },
+                "lookat": {
+                    "lat": 22.5,
+                    "lon": 82.5,
+                    "zoom": 4
+                }
+            }
+        ],
+        "gsd": [
+            27830
+        ],
+        "rainfall": {
+            "minimum": 0,
+            "maximum": 979.14
+        }
+    }
+}
