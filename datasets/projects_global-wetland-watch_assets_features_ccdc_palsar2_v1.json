@@ -1,0 +1,250 @@
+{
+    "type": "Collection",
+    "id": "projects/global-wetland-watch/assets/features/ccdc/palsar2/v1",
+    "stac_version": "1.1.0",
+    "description": "This collection contains precomputed results of the Continuous Change\nDetection and Classification (CCDC;\n[Zhu & Woodcock, 2014](https://doi.org/10.1016/j.rse.2014.01.011))\nalgorithm applied to ALOS-2 PALSAR-2 (Advanced Land Observing Satellite 2,\nPhased Array type L-band Synthetic Aperture Radar 2) ScanSAR backscatter\n(HH and HV polarizations) from 2015 to early 2024. CCDC fits harmonic\nmodels to each pixel's time series and detects breakpoints using a dynamic\nroot mean square error (RMSE) threshold. The collection is a radar\ncompanion to the Landsat-based Google Global CCDC Segments dataset\n([GOOGLE/GLOBAL_CCDC/V1](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_GLOBAL_CCDC_V1))\nand follows the same band structure, so the same tools and code work with\nboth. Because L-band radar penetrates vegetation canopies, the results are\nsensitive to flooding under vegetation, for example in swamp forests and\nflooded grasslands.\n\nModels are fitted to gamma-nought backscatter in decibels\n(&gamma;0 = 10 log10(DN&sup2;) &minus; 83.0 dB, where DN is the digital\nnumber) without spatial speckle filtering, as the temporal modeling\nalready suppresses speckle. Where orbit paths overlap, each pixel uses\nonly observations from its most frequent path (the mode of the\n`RSP_Path_Number` property), so its time series has a single viewing\ngeometry. The results are tiled by country and can be combined with\n`mosaic()`.\n\nCCDC was run with the same parameters for all images: `minObservations`\n3, `chiSquareProbability` 0.95, `minNumOfYearsScaler` 1, `dateFormat` 1\n(fractional year), `lambda` 0.3 and `maxIterations` 10000. Lower\n`chiSquareProbability` and `minObservations` values detect more and\nsmaller breaks, while a higher `lambda` gives smoother models with fewer\nnon-zero coefficients. Users who need other settings can run CCDC on the\n[PALSAR-2 ScanSAR collection](https://developers.google.com/earth-engine/datasets/catalog/JAXA_ALOS_PALSAR-2_Level2_2_ScanSAR)\nin Earth Engine.\n\nEach pixel stores variable-length arrays with one element per segment.\nThe `HH_coefs` and `HV_coefs` bands contain 2-D arrays with the 8 terms of the harmonic model\nfor each segment, in the order [offset, t, cos(&omega;t), sin(&omega;t),\ncos(2&omega;t), sin(2&omega;t), cos(3&omega;t), sin(3&omega;t)], where\n&omega; = 2&pi;.\n\n**Possible Uses:**\n\n* **Classification features:** Using harmonic coefficients, RMSE and\n  magnitudes as inputs to wetland or land cover classifiers.\n* **Change detection:** Using `tBreak` and `changeProb` to identify\n  abrupt changes such as deforestation or wetland drainage.\n* **Synthetic images:** Predicting expected backscatter for any date\n  from the fitted coefficients.\n\n**Limitations:**\n\n* **Coverage:** 79 tropical and subtropical countries in Africa, Asia\n  and the Americas, where PALSAR-2 ScanSAR observations are sufficient\n  for model fitting.\n* **Observation density:** Segments with few observations (`numObs`)\n  give less reliable fits.\n* **Period:** Tiles were processed in sequence, so the end of the\n  observation period differs slightly between tiles. There are no current\n  plans to extend the period.\n",
+    "links": [
+        {
+            "rel": "root",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+            "type": "application/json",
+            "title": "Google Earth Engine Catalog"
+        },
+        {
+            "rel": "related",
+            "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/global-wetland-watch/projects_global-wetland-watch_assets_features_ccdc_palsar2_v1",
+            "type": "text/html",
+            "title": "Run the example for projects/global-wetland-watch/assets/features/ccdc/palsar2/v1 in the Earth Engine Code Editor",
+            "code": "JavaScript"
+        },
+        {
+            "rel": "preview",
+            "href": "https://developers.google.com/earth-engine/datasets/images/global-wetland-watch/projects_global-wetland-watch_assets_features_ccdc_palsar2_v1_sample.png",
+            "type": "image/png"
+        },
+        {
+            "rel": "license",
+            "href": "https://developers.google.com/earth-engine/datasets/catalog/projects_global-wetland-watch_assets_features_ccdc_palsar2_v1#terms-of-use",
+            "type": "text/html"
+        },
+        {
+            "rel": "self",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/projects_global-wetland-watch_assets_features_ccdc_palsar2_v1.json",
+            "type": "application/json"
+        },
+        {
+            "rel": "parent",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/catalog.json",
+            "type": "application/json",
+            "title": "Global Wetland Watch"
+        }
+    ],
+    "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/version/v1.2.0/schema.json"
+    ],
+    "gee:categories": [
+        "satellite-imagery"
+    ],
+    "gee:status": "beta",
+    "gee:terms_of_use": "This dataset is licensed under\n[CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) and requires the\nfollowing attribution: \"Global Wetland Watch (DHI, UNEP-DHI, UNEP), 2026\".\n\nThe original ALOS-2 PALSAR-2 ScanSAR data for this higher-level\nvalue-added product were provided by the Japan Aerospace Exploration\nAgency (JAXA). Use of the original data is subject to the JAXA\n[G-Portal Terms of Use](https://gportal.jaxa.jp/gpr/index/eula?lang=en)\n(Section 5, Conditions for Using Data Provided by G-Portal).\n",
+    "gee:type": "image_collection",
+    "version": "1",
+    "title": "Global Wetland Watch ALOS-2 PALSAR-2 ScanSAR CCDC Segments (2015-2024) v1",
+    "extent": {
+        "spatial": {
+            "bbox": [
+                [
+                    -93,
+                    -36,
+                    160,
+                    34
+                ]
+            ]
+        },
+        "temporal": {
+            "interval": [
+                [
+                    "2015-01-01T00:00:00Z",
+                    "2024-04-01T00:00:00Z"
+                ]
+            ]
+        }
+    },
+    "license": "CC-BY-4.0",
+    "keywords": [
+        "alos2",
+        "change-detection",
+        "jaxa",
+        "palsar2",
+        "sar",
+        "satellite-imagery"
+    ],
+    "providers": [
+        {
+            "name": "Global Wetland Watch",
+            "roles": [
+                "licensor",
+                "producer"
+            ],
+            "url": "https://www.globalwetlandwatch.org/"
+        },
+        {
+            "name": "Google Earth Engine",
+            "roles": [
+                "host"
+            ],
+            "url": "https://developers.google.com/earth-engine/datasets/catalog/projects_global-wetland-watch_assets_features_ccdc_palsar2_v1"
+        }
+    ],
+    "summaries": {
+        "eo:bands": [
+            {
+                "description": "1-D array containing the date of the start of each segment (fractional year).",
+                "name": "tStart",
+                "gsd": [
+                    25
+                ]
+            },
+            {
+                "description": "1-D array containing the date of the end of each segment (fractional year).",
+                "name": "tEnd",
+                "gsd": [
+                    25
+                ]
+            },
+            {
+                "description": "1-D array containing the date of the detected breakpoint of each segment (fractional year).",
+                "name": "tBreak",
+                "gsd": [
+                    25
+                ]
+            },
+            {
+                "description": "1-D array containing the number of observations found in each segment.",
+                "name": "numObs",
+                "gsd": [
+                    25
+                ]
+            },
+            {
+                "description": "A pseudo-probability of the detected breakpoint being real.",
+                "name": "changeProb",
+                "gsd": [
+                    25
+                ]
+            },
+            {
+                "description": "2-D array containing harmonic model coefficients for HV backscatter, for each segment.",
+                "name": "HV_coefs",
+                "gsd": [
+                    25
+                ]
+            },
+            {
+                "description": "1-D array containing the root mean square error (RMSE) of the model for HV backscatter, for each segment.",
+                "name": "HV_rmse",
+                "gsd": [
+                    25
+                ]
+            },
+            {
+                "description": "1-D array containing the magnitude of the detected breakpoint for HV backscatter, for each segment.",
+                "name": "HV_magnitude",
+                "gsd": [
+                    25
+                ]
+            },
+            {
+                "description": "2-D array containing harmonic model coefficients for HH backscatter, for each segment.",
+                "name": "HH_coefs",
+                "gsd": [
+                    25
+                ]
+            },
+            {
+                "description": "1-D array containing the root mean square error (RMSE) of the model for HH backscatter, for each segment.",
+                "name": "HH_rmse",
+                "gsd": [
+                    25
+                ]
+            },
+            {
+                "description": "1-D array containing the magnitude of the detected breakpoint for HH backscatter, for each segment.",
+                "name": "HH_magnitude",
+                "gsd": [
+                    25
+                ]
+            }
+        ],
+        "gee:schema": [
+            {
+                "description": "Input sensor (scansar)",
+                "name": "sensor",
+                "type": "STRING"
+            },
+            {
+                "description": "CCDC date format (1 = fractional year)",
+                "name": "dateFormat",
+                "type": "INT"
+            },
+            {
+                "description": "CCDC chiSquareProbability",
+                "name": "chiSquare",
+                "type": "DOUBLE"
+            },
+            {
+                "description": "CCDC lambda (regularization strength of the harmonic model fit)",
+                "name": "lambda",
+                "type": "DOUBLE"
+            },
+            {
+                "description": "CCDC minObservations",
+                "name": "minObs",
+                "type": "INT"
+            },
+            {
+                "description": "CCDC minNumOfYearsScaler",
+                "name": "minYears",
+                "type": "DOUBLE"
+            },
+            {
+                "description": "CCDC maxIterations",
+                "name": "maxIter",
+                "type": "INT"
+            }
+        ],
+        "gee:visualizations": [
+            {
+                "display_name": "HV model root mean square error",
+                "image_visualization": {
+                    "band_vis": {
+                        "bands": [
+                            "HV_rmse"
+                        ],
+                        "max": [
+                            3
+                        ],
+                        "min": [
+                            0
+                        ]
+                    }
+                },
+                "lookat": {
+                    "lat": -4.2,
+                    "lon": -66,
+                    "zoom": 6
+                }
+            }
+        ],
+        "gsd": [
+            25
+        ],
+        "instruments": [
+            "PALSAR-2"
+        ],
+        "platform": [
+            "ALOS-2"
+        ]
+    }
+}
