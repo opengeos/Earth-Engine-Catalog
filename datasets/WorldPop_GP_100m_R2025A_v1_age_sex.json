@@ -1,0 +1,157 @@
+{
+    "type": "Collection",
+    "id": "WorldPop/GP/100m/R2025A/v1/age_sex",
+    "stac_version": "1.1.0",
+    "description": "The WorldPop project aims to provide detailed and open-access population\ndistribution datasets, built using transparent and peer-reviewed approaches,\nto facilitate the accurate measurement of the impacts of population growth,\nfor monitoring changes, and for planning interventions.\n\nFull details on the methods and datasets used in constructing the\ndata, along with open access publications, are provided on the\n[WorldPop website](https://www.worldpop.org/). In brief, recent census-based\npopulation counts matched to their associated administrative units are\ndisaggregated to ~100x100m grid cells through machine learning approaches\nthat exploit the relationships between population densities and a range of\ngeospatial covariate layers using Random Forest-based dasymetric\nredistribution.\n\nThis dataset depicts the estimated number of people residing in each grid\ncell broken down by age and sex groups for annual epochs from 2015 through\n2030 (Release R2025A, v1). Individual country rasters are constrained to\nsettlement areas and adjusted to match national population estimates.\n\n**Upstream missing bands:** Where source GeoTIFFs for specific bands were\nnot provided by WorldPop in Release R2025A v1, those bands are completely\nmasked (contain no valid pixels) so the 62-band schema remains uniform\nacross the collection:\n\n* `T_F` and `T_M` (total female and total male bands) across all years\n  (`2015-2030`): `FJI` (Fiji), `GBR` (United Kingdom), `GRL` (Greenland),\n  and `RUS` (Russia)\n* `T_85` (total population aged 85-89): `NRU` (Nauru) in `2025`\n  (`NRU_2025`)\n* `F_10` (female population aged 10-14): `SMR` (San Marino) in `2028`\n  (`SMR_2028`)\n",
+    "links": [
+        {
+            "rel": "root",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+            "type": "application/json",
+            "title": "Google Earth Engine Catalog"
+        },
+        {
+            "rel": "related",
+            "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WorldPop/WorldPop_GP_100m_R2025A_v1_age_sex",
+            "type": "text/html",
+            "title": "Run the example for WorldPop/GP/100m/R2025A/v1/age_sex in the Earth Engine Code Editor",
+            "code": "JavaScript"
+        },
+        {
+            "rel": "preview",
+            "href": "https://developers.google.com/earth-engine/datasets/images/WorldPop/WorldPop_GP_100m_R2025A_v1_age_sex_sample.png",
+            "type": "image/png"
+        },
+        {
+            "rel": "license",
+            "href": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_R2025A_v1_age_sex#terms-of-use",
+            "type": "text/html"
+        },
+        {
+            "rel": "latest-version",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_R2025A_v1_age_sex.json",
+            "type": "application/json",
+            "title": "WorldPop/GP/100m/R2025A/v1/age_sex"
+        },
+        {
+            "rel": "predecessor-version",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_pop_age_sex_cons_unadj.json",
+            "type": "application/json",
+            "title": "WorldPop/GP/100m/pop_age_sex_cons_unadj"
+        },
+        {
+            "rel": "self",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_R2025A_v1_age_sex.json",
+            "type": "application/json"
+        },
+        {
+            "rel": "parent",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/catalog.json",
+            "type": "application/json",
+            "title": "WorldPop"
+        }
+    ],
+    "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/version/v1.2.0/schema.json"
+    ],
+    "gee:categories": [
+        "population"
+    ],
+    "gee:terms_of_use": "WorldPop datasets are licensed under the Creative Commons Attribution 4.0\nInternational License. Users are free to use, copy, distribute, transmit,\nand adapt the work for commercial and non-commercial purposes, without\nrestriction, as long as clear attribution of the source is provided.\n",
+    "gee:type": "image_collection",
+    "sci:citation": "Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A.,\nWoods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A. 2025.\nEstimates of 2015-2030 total number of people per grid square broken down by gender and age\ngroupings at a resolution of 3 arc (approximately 100m at the equator) R2025A version v1.\nGlobal Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237).\nWorldPop - School of Geography and Environmental Science, University of Southampton.\n[doi:10.5258/SOTON/WP00841](https://doi.org/10.5258/SOTON/WP00841)\n",
+    "sci:doi": "10.5258/SOTON/WP00841",
+    "version": "R2025A_v1",
+    "gee:status": "ready",
+    "title": "WorldPop Global Project Population Data (R2025A): Estimated Age and Sex Structures per 100x100m Grid Square",
+    "extent": {
+        "spatial": {
+            "bbox": [
+                [
+                    -180,
+                    -90,
+                    180,
+                    90
+                ]
+            ]
+        },
+        "temporal": {
+            "interval": [
+                [
+                    "2015-01-01T00:00:00Z",
+                    "2031-01-01T00:00:00Z"
+                ]
+            ]
+        }
+    },
+    "license": "CC-BY-4.0",
+    "keywords": [
+        "demography",
+        "population",
+        "worldpop"
+    ],
+    "providers": [
+        {
+            "name": "WorldPop",
+            "roles": [
+                "licensor",
+                "producer"
+            ],
+            "url": "https://www.worldpop.org"
+        },
+        {
+            "name": "Google Earth Engine",
+            "roles": [
+                "host"
+            ],
+            "url": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_R2025A_v1_age_sex"
+        }
+    ],
+    "summaries": {
+        "gee:schema": [
+            {
+                "description": "ISO 3166-1 alpha-3 country code",
+                "name": "country",
+                "type": "STRING"
+            },
+            {
+                "description": "Year of the population estimate (2015-2030)",
+                "name": "year",
+                "type": "DOUBLE"
+            }
+        ],
+        "gee:visualizations": [
+            {
+                "display_name": "Population Aged 25-29",
+                "image_visualization": {
+                    "band_vis": {
+                        "bands": [
+                            "T_25"
+                        ],
+                        "max": [
+                            5
+                        ],
+                        "min": [
+                            0
+                        ],
+                        "palette": [
+                            "24126c",
+                            "1fff4f",
+                            "d4ff50"
+                        ]
+                    }
+                },
+                "lookat": {
+                    "lat": 34.769,
+                    "lon": 113.643,
+                    "zoom": 7
+                }
+            }
+        ],
+        "gsd": [
+            92.77
+        ]
+    }
+}

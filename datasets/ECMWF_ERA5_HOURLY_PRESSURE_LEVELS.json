@@ -2,7 +2,7 @@
     "type": "Collection",
     "id": "ECMWF/ERA5/HOURLY_PRESSURE_LEVELS",
     "stac_version": "1.1.0",
-    "description": "ERA5 is the fifth generation ECMWF atmospheric reanalysis of the global\nclimate. Reanalysis combines model data with observations from across the\nworld into a globally complete and consistent dataset. ERA5 replaces its\npredecessor, the ERA-Interim reanalysis.\n\nThis dataset contains 3D parameters at 37 pressure levels.\n",
+    "description": "ERA5 is the fifth generation ECMWF atmospheric reanalysis of the global\nclimate. Reanalysis combines model data with observations from across the\nworld into a globally complete and consistent dataset. ERA5 replaces its\npredecessor, the ERA-Interim reanalysis.\n\nThis dataset contains 3D parameters at 37 pressure levels.\n\nIn Earth Engine, this dataset is available from 2026-06-03 onward;\nhistorical data back to 1940 are available at select pressure levels in\n[ECMWF/ERA5/HOURLY](https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_HOURLY).\n",
     "links": [
         {
             "rel": "root",
@@ -70,8 +70,8 @@
         "temporal": {
             "interval": [
                 [
-                    "1940-01-01T00:00:00Z",
-                    "2026-11-30T23:00:00Z"
+                    "2026-06-03T00:00:00Z",
+                    "2026-12-01T23:00:00Z"
                 ]
             ]
         }
