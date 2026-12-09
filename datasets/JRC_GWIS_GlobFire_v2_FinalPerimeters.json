@@ -2,7 +2,7 @@
     "type": "Collection",
     "id": "JRC/GWIS/GlobFire/v2/FinalPerimeters",
     "stac_version": "1.1.0",
-    "description": "Fire boundaries based on the MODIS dataset MCD64A1. The data were computed\nbased on an algorithm that relies on encoding in a graph structure\na space-time relationship among patches of burned areas.\n\nEach fire has a unique number identifying the event.\n",
+    "description": "Fire boundaries based on the MODIS dataset MCD64A1. The data were computed\nbased on an algorithm that relies on encoding in a graph structure\na space-time relationship among patches of burned areas.\n\nEach fire has a unique number identifying the event. There are 44 global\nfeatures that should be excluded in analysis.\n",
     "links": [
         {
             "rel": "root",
@@ -120,15 +120,9 @@
     "summaries": {
         "gee:schema": [
             {
-                "description": "Fire area, square meters",
-                "name": "area",
-                "type": "DOUBLE",
-                "units": "m^2"
-            },
-            {
                 "description": "Final fire date in milliseconds since 1970-01-01",
-                "name": "FinalDate",
-                "type": "INT"
+                "name": "FDate",
+                "type": "DOUBLE"
             },
             {
                 "description": "Numeric id of the fire",
@@ -137,36 +131,22 @@
             },
             {
                 "description": "Initial fire date in milliseconds since 1970-01-01",
-                "name": "InitialDate",
-                "type": "INT"
+                "name": "IDate",
+                "type": "DOUBLE"
             }
         ],
         "gee:visualizations": [
             {
-                "display_name": "Countries",
+                "display_name": "GlobFire Final",
                 "lookat": {
                     "lat": 38.56,
                     "lon": -122.121,
                     "zoom": 12
                 },
-                "polygon_visualization": {
-                    "property_name": "area",
-                    "property_vis": {
-                        "max": [
-                            600000000
-                        ],
-                        "min": [
-                            0
-                        ],
-                        "palette": [
-                            "f5ff64",
-                            "b5ffb4",
-                            "beeaff",
-                            "ffc0e8",
-                            "8e8dff",
-                            "adadad"
-                        ]
-                    }
+                "table_visualization": {
+                    "color": "d63000",
+                    "fill_color": "ff6e0888",
+                    "width": 1
                 }
             }
         ],
