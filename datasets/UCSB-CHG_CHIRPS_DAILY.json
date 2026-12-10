@@ -2,7 +2,7 @@
     "type": "Collection",
     "id": "UCSB-CHG/CHIRPS/DAILY",
     "stac_version": "1.1.0",
-    "description": "Climate Hazards Center InfraRed Precipitation with Station data (CHIRPS)\nis a 30+ year quasi-global rainfall dataset. CHIRPS incorporates\n0.05\u00b0 resolution satellite imagery with in-situ station data\nto create gridded rainfall time series for trend analysis and seasonal\ndrought monitoring.\n",
+    "description": "The Climate Hazards Center will end production of CHIRPS v2 after\nDecember 2026 and encourages users to transition to CHIRPS v3. Daily CHIRPS\nv3 data are available as\n[UCSB-CHC/CHIRPS/V3/DAILY_RNL](https://developers.google.com/earth-engine/datasets/catalog/UCSB-CHC_CHIRPS_V3_DAILY_RNL)\n(based on ERA5) and\n[UCSB-CHC/CHIRPS/V3/DAILY_SAT](https://developers.google.com/earth-engine/datasets/catalog/UCSB-CHC_CHIRPS_V3_DAILY_SAT)\n(based on IMERG).\n\nClimate Hazards Center InfraRed Precipitation with Station data (CHIRPS)\nis a 30+ year quasi-global rainfall dataset. CHIRPS incorporates\n0.05\u00b0 resolution satellite imagery with in-situ station data\nto create gridded rainfall time series for trend analysis and seasonal\ndrought monitoring.\n",
     "links": [
         {
             "rel": "root",
