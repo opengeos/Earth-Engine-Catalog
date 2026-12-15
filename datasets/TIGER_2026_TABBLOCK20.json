@@ -1,8 +1,8 @@
 {
     "type": "Collection",
-    "id": "TIGER/2020/TABBLOCK20",
+    "id": "TIGER/2026/TABBLOCK20",
     "stac_version": "1.1.0",
-    "description": "The United States Census Bureau regularly releases\na geodatabase named TIGER. This dataset contains the 2020 census\nblocks, roughly equivalent to a city block. There are just over\neight million polygon features covering the United States, the District\nof Columbia, Puerto Rico, and the\n[Island areas](https://www.census.gov/programs-surveys/decennial-census/decade/2020/planning-management/release/2020-island-areas-data-products.html).\n\nFor full technical details on all TIGER 2020 products, see the\n[TIGER technical documentation](https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2020/TGRSHP2020_TechDoc.pdf).\n",
+    "description": "This dataset contains the 2026 release of\n2020 Census tabulation blocks, roughly equivalent to a city block. There\nare 8,180,866 polygon features covering the United States, the District of\nColumbia, Puerto Rico, and the Island areas.\n\nNote that this TIGER 2026 release retains the 2020 Census block\ndelineation, including Connecticut's 8 legacy counties (whereas\n`TIGER/2026/Counties`, `TIGER/2026/TRACT`, and `TIGER/2026/BG` use\nPlanning Regions). Compared to\n`TIGER/2020/TABBLOCK20`, it adds 2020 Decennial Census `POP20` and\n`HOUSING20` counts and `GEOIDFQ20`, and omits `UATYPE20`.\n\nFor full technical details on all TIGER 2026 products, see the\n[TIGER technical documentation](https://www2.census.gov/geo/pdfs/maps-data/data/tiger/tgrshp2026/TGRSHP2026_TechDoc.pdf).\n",
     "links": [
         {
             "rel": "root",
@@ -12,31 +12,47 @@
         },
         {
             "rel": "related",
-            "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/TIGER_2020_TABBLOCK20",
+            "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/TIGER_2026_TABBLOCK20",
             "type": "text/html",
-            "title": "Run the example for TIGER/2020/TABBLOCK20 in the Earth Engine Code Editor",
+            "title": "Run the example for TIGER/2026/TABBLOCK20 in the Earth Engine Code Editor",
             "code": "JavaScript"
         },
         {
             "rel": "preview",
-            "href": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2020_TABBLOCK20_sample.png",
+            "href": "https://developers.google.com/earth-engine/datasets/images/TIGER/TIGER_2026_TABBLOCK20_sample.png",
             "type": "image/png"
         },
         {
             "rel": "license",
-            "href": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2020_TABBLOCK20#terms-of-use",
+            "href": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_TABBLOCK20#terms-of-use",
             "type": "text/html"
         },
         {
             "rel": "related",
-            "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/TIGER_2020_TABBLOCK20_FeatureView",
+            "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/TIGER/TIGER_2026_TABBLOCK20_FeatureView",
             "type": "text/html",
-            "title": "Run the example for TIGER/2020/TABBLOCK20 in the Earth Engine Code Editor",
+            "title": "Run the example for TIGER/2026/TABBLOCK20 in the Earth Engine Code Editor",
             "code": "JavaScript"
         },
         {
-            "rel": "self",
+            "rel": "source",
+            "href": "https://www2.census.gov/geo/tiger/TGRGDB26/tlgdb_2026_us_block.gdb.zip"
+        },
+        {
+            "rel": "latest-version",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2026_TABBLOCK20.json",
+            "type": "application/json",
+            "title": "TIGER/2026/TABBLOCK20"
+        },
+        {
+            "rel": "predecessor-version",
             "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2020_TABBLOCK20.json",
+            "type": "application/json",
+            "title": "TIGER/2020/TABBLOCK20"
+        },
+        {
+            "rel": "self",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2026_TABBLOCK20.json",
             "type": "application/json"
         },
         {
@@ -53,28 +69,28 @@
     "gee:categories": [
         "infrastructure-boundaries"
     ],
-    "gee:terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available to you through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
+    "gee:terms_of_use": "The U.S. Census Bureau offers some of its public data\nin machine-readable format via an Application Programming Interface\n(API). All of the content, documentation, code and related materials\nmade available through the API are subject to [these terms and\nconditions](https://www.census.gov/data/developers/about/terms-of-service.html).\n",
     "gee:type": "table",
     "sci:citation": "For the creation of any reports, publications, new data sets, derived\nproducts, or services resulting from the data set, users should\n[cite the US Census Bureau](https://www.census.gov/about/policies/citation.html).\n",
-    "version": "2020",
+    "version": "2026",
     "gee:status": "ready",
-    "title": "TIGER: 2020 Tabulation (Census) Block ",
+    "title": "TIGER: US Census Tabulation Blocks 2026",
     "extent": {
         "spatial": {
             "bbox": [
                 [
-                    -180,
-                    -14.69,
-                    -64.435,
-                    71.567
+                    -179.231086,
+                    -14.601813,
+                    179.859681,
+                    71.439786
                 ]
             ]
         },
         "temporal": {
             "interval": [
                 [
-                    "2020-01-01T00:00:00Z",
-                    "2020-01-02T00:00:00Z"
+                    "2026-01-01T00:00:00Z",
+                    "2027-01-01T00:00:00Z"
                 ]
             ]
         }
@@ -104,7 +120,7 @@
             "roles": [
                 "host"
             ],
-            "url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2020_TABBLOCK20"
+            "url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_TABBLOCK20"
         }
     ],
     "summaries": {
@@ -112,12 +128,14 @@
             {
                 "description": "2020 Census land area",
                 "name": "ALAND20",
-                "type": "DOUBLE"
+                "type": "DOUBLE",
+                "units": "m^2"
             },
             {
                 "description": "2020 Census water area",
                 "name": "AWATER20",
-                "type": "DOUBLE"
+                "type": "DOUBLE",
+                "units": "m^2"
             },
             {
                 "description": "2020 Census tabulation block number",
@@ -140,6 +158,17 @@
                 "type": "STRING"
             },
             {
+                "description": "Fully qualified 2020 Census geographic identifier",
+                "name": "GEOIDFQ20",
+                "type": "STRING"
+            },
+            {
+                "description": "2020 Census housing unit count",
+                "name": "HOUSING20",
+                "type": "DOUBLE",
+                "units": "count"
+            },
+            {
                 "description": "2020 Census latitude of the internal point",
                 "name": "INTPTLAT20",
                 "type": "STRING"
@@ -160,6 +189,12 @@
                 "type": "STRING"
             },
             {
+                "description": "2020 Census population count",
+                "name": "POP20",
+                "type": "DOUBLE",
+                "units": "count"
+            },
+            {
                 "description": "2020 Census state FIPS code",
                 "name": "STATEFP20",
                 "type": "STRING"
@@ -175,11 +210,6 @@
                 "type": "STRING"
             },
             {
-                "description": "2020 Census urban area type",
-                "name": "UATYPE20",
-                "type": "STRING"
-            },
-            {
                 "description": "2020 Census urban/rural indicator",
                 "name": "UR20",
                 "type": "STRING"
@@ -187,37 +217,37 @@
         ],
         "gee:visualizations": [
             {
-                "display_name": "Water area 2020",
+                "display_name": "Population 2020",
                 "lookat": {
-                    "lat": 40.9,
-                    "lon": -73.15,
-                    "zoom": 9
+                    "lat": 40.74101,
+                    "lon": -73.99172,
+                    "zoom": 13
                 },
                 "polygon_visualization": {
-                    "property_name": "AWATER20",
+                    "property_name": "POP20",
                     "property_vis": {
                         "max": [
-                            10000000
+                            700
                         ],
                         "min": [
                             0
                         ],
                         "palette": [
-                            "d8d9d9",
-                            "aaaaaa",
-                            "b6dfe9",
-                            "2ea3f2",
-                            "0c71c3"
+                            "f7f7f7",
+                            "fee08b",
+                            "fc8d59",
+                            "d73027",
+                            "7f0000"
                         ]
                     }
                 }
             },
             {
-                "display_name": "Water area 2020",
+                "display_name": "Population 2020",
                 "lookat": {
-                    "lat": 40.9,
-                    "lon": -73.15,
-                    "zoom": 9
+                    "lat": 40.74101,
+                    "lon": -73.99172,
+                    "zoom": 13
                 },
                 "visualize_as": "FeatureView"
             }
