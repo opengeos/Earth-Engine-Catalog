@@ -1,0 +1,436 @@
+{
+    "type": "Collection",
+    "id": "NASA/VIIRS/002/VJ110A1",
+    "stac_version": "1.1.0",
+    "description": "The VIIRS/JPSS1 Snow Cover Daily L3 Global 375m SIN Grid (VJ110A1) Version 2\nproduct provides daily global snow cover extent derived from Visible Infrared\nImaging Radiometer Suite (VIIRS) observations aboard the Joint Polar\nSatellite System-1 (JPSS-1, also known as NOAA-20) satellite. Daily tiles\nare gridded on a 375 m nominal (~370.65 m) equal-area Sinusoidal projection\nfrom 6-minute Level-2 swaths (VJ110), selecting the best daytime\nobservation per pixel based on solar zenith angle, proximity to nadir, and\ngrid-cell coverage.\n\nSnow cover is identified using the Normalized Difference Snow Index (NDSI),\ncalculated from VIIRS 375 m imagery bands I1 (0.640 \u00b5m) and I3\n(1.61 \u00b5m) over daytime (solar zenith angle < 85\u00b0) land and inland\nwater pixels, followed by cloud masking (VJ135_L2) and six quality screens\n(inland water, low visible reflectance, low NDSI, combined surface\ntemperature/elevation, high shortwave infrared (SWIR) reflectance, and high\nsolar zenith angle). Version 2 incorporates MODIS-Aqua cross-calibrated\nradiances, detector quality assurance (QA) scanline averaging, and Snow\nWater Index (SWI) screening (`Basic_QA = 249`).\n\nIn Earth Engine, scale factors are already applied and fill values are\nmasked out. Unlike MODIS `MOD10A1`, `VJ110A1` does not include snow albedo\nor `orbit_pnt` bands.\n\nDocumentation:\n\n* [User's Guide](https://nsidc.org/sites/default/files/documents/user-guide/multi_vnp10a1-v002-userguide.pdf)\n\n* [Algorithm Theoretical Basis Document (ATBD)](https://nsidc.org/sites/default/files/viirs_snow_cover_atbd_2015.pdf)\n\n* [General Documentation](https://nsidc.org/data/vj110a1/versions/2)\n",
+    "links": [
+        {
+            "rel": "root",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+            "type": "application/json",
+            "title": "Google Earth Engine Catalog"
+        },
+        {
+            "rel": "related",
+            "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_VIIRS_002_VJ110A1",
+            "type": "text/html",
+            "title": "Run the example for NASA/VIIRS/002/VJ110A1 in the Earth Engine Code Editor",
+            "code": "JavaScript"
+        },
+        {
+            "rel": "preview",
+            "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_VIIRS_002_VJ110A1_sample.png",
+            "type": "image/png"
+        },
+        {
+            "rel": "license",
+            "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ110A1#terms-of-use",
+            "type": "text/html"
+        },
+        {
+            "rel": "cite-as",
+            "href": "https://doi.org/10.5067/UAJGR7WVWDDI"
+        },
+        {
+            "rel": "self",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_VIIRS_002_VJ110A1.json",
+            "type": "application/json"
+        },
+        {
+            "rel": "parent",
+            "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+            "type": "application/json",
+            "title": "NASA"
+        }
+    ],
+    "stac_extensions": [
+        "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+        "https://stac-extensions.github.io/version/v1.2.0/schema.json"
+    ],
+    "gee:categories": [
+        "cryosphere"
+    ],
+    "gee:interval": {
+        "interval": 1,
+        "type": "cadence",
+        "unit": "day"
+    },
+    "gee:provider_ids": [
+        "C3173453979-NSIDC_CPRD"
+    ],
+    "gee:terms_of_use": "These data are freely, openly, and fully available to use without\nrestrictions, provided that you cite the data according to the recommended\ncitation at\n[NSIDC Data Use and Copyright](https://nsidc.org/about/data-use-and-copyright).\nFor more information on the NASA EOSDIS Data Use Policy, see\n[NASA Earthdata Data and Information Guidance](https://www.earthdata.nasa.gov/engage/open-data-services-software-policies/data-information-guidance).\n\nAs a condition of using these data, you must cite the use of this data set:\n\nRiggs, G. A. and D. K. Hall. (2023). VIIRS/JPSS1 Snow Cover Daily L3 Global\n375m SIN Grid, Version 2 [Data Set]. Boulder, Colorado USA. NASA National\nSnow and Ice Data Center Distributed Active Archive Center.\n[https://doi.org/10.5067/UAJGR7WVWDDI](https://doi.org/10.5067/UAJGR7WVWDDI).\n",
+    "gee:type": "image_collection",
+    "sci:citation": "Riggs, G. A. and D. K. Hall. (2023). VIIRS/JPSS1 Snow Cover Daily L3 Global\n375m SIN Grid, Version 2 [Data Set]. Boulder, Colorado USA. NASA National\nSnow and Ice Data Center Distributed Active Archive Center.\n[https://doi.org/10.5067/UAJGR7WVWDDI](https://doi.org/10.5067/UAJGR7WVWDDI).\n",
+    "sci:doi": "10.5067/UAJGR7WVWDDI",
+    "version": "002",
+    "gee:status": "ready",
+    "title": "VJ110A1.002: VIIRS/JPSS1 Snow Cover Daily L3 Global 375m SIN Grid",
+    "extent": {
+        "spatial": {
+            "bbox": [
+                [
+                    -180,
+                    -90,
+                    180,
+                    90
+                ]
+            ]
+        },
+        "temporal": {
+            "interval": [
+                [
+                    "2018-01-05T00:00:00Z",
+                    "2026-12-14T00:00:00Z"
+                ]
+            ]
+        }
+    },
+    "license": "other",
+    "keywords": [
+        "cryosphere",
+        "daily",
+        "geophysical",
+        "global",
+        "nasa",
+        "noaa",
+        "nsidc",
+        "snow",
+        "viirs"
+    ],
+    "providers": [
+        {
+            "name": "NASA NSIDC DAAC at CIRES",
+            "roles": [
+                "licensor",
+                "producer"
+            ],
+            "url": "https://doi.org/10.5067/UAJGR7WVWDDI"
+        },
+        {
+            "name": "Google Earth Engine",
+            "roles": [
+                "host"
+            ],
+            "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ110A1"
+        }
+    ],
+    "summaries": {
+        "eo:bands": [
+            {
+                "description": "Scaled NDSI (`NDSI * 100`) computed for VJ110 and selected as the best\ndaytime observation of the day. Values 10-100 represent scaled NDSI\nfor snow or lake-ice cover (not fractional snow-covered area\npercentage), and 0 indicates snow-free land or reversed snow\ndetections.\n",
+                "gee:units": "Dimensionless",
+                "name": "NDSI_Snow_Cover",
+                "gsd": [
+                    375
+                ]
+            },
+            {
+                "description": "Landcover or flag class describing why NDSI cannot be calculated.\n",
+                "gee:classes": [
+                    {
+                        "description": "No decision",
+                        "value": 201
+                    },
+                    {
+                        "description": "Night",
+                        "value": 211
+                    },
+                    {
+                        "description": "Inland water",
+                        "value": 237
+                    },
+                    {
+                        "description": "Ocean",
+                        "value": 239
+                    },
+                    {
+                        "description": "Cloud",
+                        "value": 250
+                    },
+                    {
+                        "description": "Missing L1B data",
+                        "value": 251
+                    },
+                    {
+                        "description": "Calibrated L1B data failed",
+                        "value": 252
+                    },
+                    {
+                        "description": "Bowtie trim",
+                        "value": 253
+                    },
+                    {
+                        "description": "L1B fill",
+                        "value": 254
+                    }
+                ],
+                "name": "NDSI_Snow_Cover_Class",
+                "gsd": [
+                    375
+                ]
+            },
+            {
+                "description": "Raw Normalized Difference Snow Index (NDSI) prior to screening or\ncloud masking, computed for all daytime land and inland water pixels.\n",
+                "gee:units": "Dimensionless",
+                "name": "NDSI",
+                "gsd": [
+                    375
+                ]
+            },
+            {
+                "description": "Basic quality estimate of the algorithm result.\n",
+                "gee:classes": [
+                    {
+                        "description": "Best quality",
+                        "value": 0
+                    },
+                    {
+                        "description": "Good quality",
+                        "value": 1
+                    },
+                    {
+                        "description": "Poor quality (poor L1B detector QA or reflectance outside\n0.07-1.00)\n",
+                        "value": 2
+                    },
+                    {
+                        "description": "Other quality (70 <= solar zenith angle < 85 degrees)\n",
+                        "value": 3
+                    },
+                    {
+                        "description": "Night",
+                        "value": 211
+                    },
+                    {
+                        "description": "Ocean",
+                        "value": 239
+                    },
+                    {
+                        "description": "Snow Water Index (SWI) screened (SWI <= 0.21; snow cover retained)\n",
+                        "value": 249
+                    },
+                    {
+                        "description": "Cloud",
+                        "value": 250
+                    },
+                    {
+                        "description": "Missing L1B data",
+                        "value": 251
+                    },
+                    {
+                        "description": "Calibrated L1B data failed",
+                        "value": 252
+                    },
+                    {
+                        "description": "Bowtie trim",
+                        "value": 253
+                    },
+                    {
+                        "description": "L1B fill",
+                        "value": 254
+                    }
+                ],
+                "name": "Basic_QA",
+                "gsd": [
+                    375
+                ]
+            },
+            {
+                "description": "Bit flags indicating screen results, cloud confidence flags, and the\npresence of inland water.\n",
+                "gee:bitmask": {
+                    "bitmask_parts": [
+                        {
+                            "bit_count": 1,
+                            "description": "Inland water flag",
+                            "first_bit": 0,
+                            "values": [
+                                {
+                                    "description": "No",
+                                    "value": 0
+                                },
+                                {
+                                    "description": "Yes",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "bit_count": 1,
+                            "description": "Low visible screen",
+                            "first_bit": 1,
+                            "values": [
+                                {
+                                    "description": "Passed or not applied",
+                                    "value": 0
+                                },
+                                {
+                                    "description": "Failed (land I1 or M4 <= 0.07 reversed to 0; inland water\n<= 0.10 set to 237)\n",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "bit_count": 1,
+                            "description": "Low NDSI screen",
+                            "first_bit": 2,
+                            "values": [
+                                {
+                                    "description": "Passed or not applied",
+                                    "value": 0
+                                },
+                                {
+                                    "description": "Failed (0.0 < NDSI < 0.10 reversed to 0)\n",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "bit_count": 1,
+                            "description": "Combined surface temperature and height screen or flag",
+                            "first_bit": 3,
+                            "values": [
+                                {
+                                    "description": "Not triggered",
+                                    "value": 0
+                                },
+                                {
+                                    "description": "Brightness temperature >= 281 K: reversed to 0 if\nheight < 1300 m, or snow retained and flagged if\nheight >= 1300 m\n",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "bit_count": 1,
+                            "description": "High SWIR screen or flag",
+                            "first_bit": 4,
+                            "values": [
+                                {
+                                    "description": "Not triggered",
+                                    "value": 0
+                                },
+                                {
+                                    "description": "SWIR (I3) > 0.45 (reversed to 0), or 0.25 < SWIR <= 0.45\n(snow retained and flagged)\n",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "bit_count": 1,
+                            "description": "Cloud mask probably cloudy",
+                            "first_bit": 5,
+                            "values": [
+                                {
+                                    "description": "No",
+                                    "value": 0
+                                },
+                                {
+                                    "description": "Yes (treated as clear and flagged)",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "bit_count": 1,
+                            "description": "Cloud mask probably clear",
+                            "first_bit": 6,
+                            "values": [
+                                {
+                                    "description": "No",
+                                    "value": 0
+                                },
+                                {
+                                    "description": "Yes (treated as clear and flagged)",
+                                    "value": 1
+                                }
+                            ]
+                        },
+                        {
+                            "bit_count": 1,
+                            "description": "Solar zenith flag",
+                            "first_bit": 7,
+                            "values": [
+                                {
+                                    "description": "Solar zenith angle < 70 deg or night",
+                                    "value": 0
+                                },
+                                {
+                                    "description": "70 deg <= solar zenith angle < 85 deg (higher uncertainty)\n",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ],
+                    "total_bit_count": 8
+                },
+                "name": "Algorithm_bit_flags_QA",
+                "gsd": [
+                    375
+                ]
+            },
+            {
+                "description": "Pointer to the L2 swath granule mapped into the tile (index into\nthe source HDF5 `GranulePointerArray` metadata, which is not exposed\nin Earth Engine).\n",
+                "name": "granule_pnt",
+                "gsd": [
+                    375
+                ]
+            }
+        ],
+        "gee:schema": [
+            {
+                "description": "The number of source tiles that were mosaicked to create this image.\n",
+                "name": "num_tiles",
+                "type": "INT"
+            }
+        ],
+        "gee:visualizations": [
+            {
+                "display_name": "Snow Cover",
+                "image_visualization": {
+                    "band_vis": {
+                        "bands": [
+                            "NDSI_Snow_Cover"
+                        ],
+                        "max": [
+                            100
+                        ],
+                        "min": [
+                            0
+                        ],
+                        "palette": [
+                            "000000",
+                            "0dffff",
+                            "0524ff",
+                            "ffffff"
+                        ]
+                    }
+                },
+                "lookat": {
+                    "lat": 30,
+                    "lon": 82,
+                    "zoom": 4
+                }
+            }
+        ],
+        "gsd": [
+            375
+        ],
+        "instruments": [
+            "VIIRS"
+        ],
+        "platform": [
+            "NOAA-20"
+        ],
+        "NDSI": {
+            "minimum": -1,
+            "maximum": 1
+        },
+        "NDSI_Snow_Cover": {
+            "minimum": 0,
+            "maximum": 100
+        },
+        "granule_pnt": {
+            "minimum": 0,
+            "maximum": 254
+        }
+    }
+}

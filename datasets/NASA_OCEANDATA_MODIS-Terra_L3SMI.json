@@ -144,7 +144,7 @@
             },
             {
                 "description": "Normalized fluorescence line height",
-                "gee:units": "mW cm-2 &mu;m-1 sr-1",
+                "gee:units": "mW cm-2 \u00b5m-1 sr-1",
                 "name": "nflh",
                 "gsd": [
                     4616
@@ -260,7 +260,7 @@
             },
             {
                 "description": "Sea surface temperature",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "sst",
                 "gsd": [
                     4616
@@ -268,7 +268,7 @@
             },
             {
                 "description": "Nighttime Sea Surface Temperature",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "nsst",
                 "gsd": [
                     4616

@@ -90,7 +90,7 @@
             "interval": [
                 [
                     "1981-09-01T00:00:00Z",
-                    "2026-12-12T00:00:00Z"
+                    "2026-12-13T00:00:00Z"
                 ]
             ]
         }
@@ -130,7 +130,7 @@
             {
                 "description": "Daily sea surface temperature",
                 "gee:scale": 0.01,
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "sst",
                 "gsd": [
                     27830
@@ -139,7 +139,7 @@
             {
                 "description": "Temperature anomaly; the daily OISST minus a 30-year climatological mean.",
                 "gee:scale": 0.01,
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "anom",
                 "gsd": [
                     27830
@@ -157,7 +157,7 @@
             {
                 "description": "Estimated error; standard deviation of analyzed sea surface temperature.",
                 "gee:scale": 0.01,
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "err",
                 "gsd": [
                     27830

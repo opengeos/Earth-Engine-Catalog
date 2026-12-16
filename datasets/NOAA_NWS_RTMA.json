@@ -69,7 +69,7 @@
             "interval": [
                 [
                     "2011-01-01T00:00:00Z",
-                    "2026-12-14T18:00:00Z"
+                    "2026-12-15T18:00:00Z"
                 ]
             ]
         }
@@ -129,7 +129,7 @@
             },
             {
                 "description": "Temperature",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "TMP",
                 "gsd": [
                     2500
@@ -137,7 +137,7 @@
             },
             {
                 "description": "Dew point temperature",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "DPT",
                 "gsd": [
                     2500

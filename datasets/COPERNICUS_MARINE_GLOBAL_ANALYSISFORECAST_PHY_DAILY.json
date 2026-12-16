@@ -71,7 +71,7 @@
             "interval": [
                 [
                     "2022-06-01T00:00:00Z",
-                    "2026-12-23T00:00:00Z"
+                    "2026-12-24T00:00:00Z"
                 ]
             ]
         }
@@ -128,7 +128,7 @@
             },
             {
                 "description": "Sea Ice Surface Temperature",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "ist",
                 "gsd": [
                     9276.62
@@ -192,7 +192,7 @@
             },
             {
                 "description": "Sea Bottom Temperature",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "tob",
                 "gsd": [
                     9276.62

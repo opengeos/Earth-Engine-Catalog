@@ -108,7 +108,7 @@
         "eo:bands": [
             {
                 "description": "Daytime UHI",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "Daytime",
                 "gsd": [
                     300
@@ -116,7 +116,7 @@
             },
             {
                 "description": "Nighttime UHI",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "Nighttime",
                 "gsd": [
                     300

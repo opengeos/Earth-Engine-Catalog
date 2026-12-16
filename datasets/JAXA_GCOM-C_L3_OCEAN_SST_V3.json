@@ -78,7 +78,7 @@
             "interval": [
                 [
                     "2018-01-22T00:00:00Z",
-                    "2026-12-01T00:00:00Z"
+                    "2026-12-13T00:00:00Z"
                 ]
             ]
         }
@@ -115,7 +115,7 @@
         "eo:bands": [
             {
                 "description": "Temperature of sea surface.",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "SST_AVE",
                 "gsd": [
                     4638.3

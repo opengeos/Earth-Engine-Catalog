@@ -122,7 +122,7 @@
         "eo:bands": [
             {
                 "description": "The lowest air temperature recorded at 2 meters above the ground\nsurface over a 24-hour period.\n",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "minimum_temperature",
                 "gsd": [
                     5566
@@ -130,7 +130,7 @@
             },
             {
                 "description": "The highest air temperature recorded at 2 meters above the ground\nsurface over a 24-hour period.\n",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "maximum_temperature",
                 "gsd": [
                     5566
@@ -162,7 +162,7 @@
             },
             {
                 "description": "A measure of how hot it feels when temperature and humidity are\ncombined.\n",
-                "gee:units": "&deg;F",
+                "gee:units": "\u00b0F",
                 "name": "heat_index",
                 "gsd": [
                     5566

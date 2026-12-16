@@ -64,7 +64,7 @@
             "interval": [
                 [
                     "1979-01-01T00:00:00Z",
-                    "2026-12-13T00:00:00Z"
+                    "2026-12-14T00:00:00Z"
                 ]
             ]
         }
@@ -99,7 +99,7 @@
         "eo:bands": [
             {
                 "description": "daily maximum temperature",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "tmax",
                 "gsd": [
                     55500
@@ -107,7 +107,7 @@
             },
             {
                 "description": "daily minimum temperature",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "tmin",
                 "gsd": [
                     55500

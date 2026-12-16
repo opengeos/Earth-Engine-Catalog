@@ -117,7 +117,7 @@
             {
                 "description": "Mean temperature",
                 "gee:scale": 0.1,
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "tavg",
                 "gsd": [
                     927.67
@@ -126,7 +126,7 @@
             {
                 "description": "Minimum temperature",
                 "gee:scale": 0.1,
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "tmin",
                 "gsd": [
                     927.67
@@ -135,7 +135,7 @@
             {
                 "description": "Maximum temperature",
                 "gee:scale": 0.1,
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "tmax",
                 "gsd": [
                     927.67

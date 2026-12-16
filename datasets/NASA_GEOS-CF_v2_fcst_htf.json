@@ -69,7 +69,7 @@
             "interval": [
                 [
                     "2025-08-04T00:00:00Z",
-                    "2026-12-13T09:00:00Z"
+                    "2026-12-14T09:00:00Z"
                 ]
             ]
         }
@@ -129,7 +129,7 @@
             },
             {
                 "description": "Particulate matter with diameter below 2.5 um mass at RH 35% (includes water) mass concentration in dry air",
-                "gee:units": "&mu;g/m&sup3",
+                "gee:units": "\u00b5g/m^3",
                 "name": "PM25_RH35",
                 "gsd": [
                     27750

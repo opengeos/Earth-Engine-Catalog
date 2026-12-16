@@ -115,7 +115,7 @@
             },
             {
                 "description": "Daily maximum Heat Index.",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "himax",
                 "gsd": [
                     5566
@@ -147,7 +147,7 @@
             },
             {
                 "description": "Daily maximum wet bulb globe temperature.",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "wbgtmax",
                 "gsd": [
                     5566
@@ -171,7 +171,7 @@
             },
             {
                 "description": "Daily maximum near-surface air temperature.",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "Tmax",
                 "gsd": [
                     5566
@@ -179,7 +179,7 @@
             },
             {
                 "description": "Daily minimum near-surface air temperature.",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "Tmin",
                 "gsd": [
                     5566

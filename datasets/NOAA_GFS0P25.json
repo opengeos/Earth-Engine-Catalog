@@ -149,7 +149,7 @@
             "interval": [
                 [
                     "2015-07-01T00:00:00Z",
-                    "2026-12-14T18:00:00Z"
+                    "2026-12-15T18:00:00Z"
                 ]
             ]
         }
@@ -195,7 +195,7 @@
         "eo:bands": [
             {
                 "description": "Temperature 2m above ground",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "temperature_2m_above_ground",
                 "gsd": [
                     27830
@@ -211,7 +211,7 @@
             },
             {
                 "description": "Dew point temperature 2m above ground (available starting from 2025/01/15)",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "dew_point_temperature_2m_above_ground",
                 "gsd": [
                     27830
@@ -227,7 +227,7 @@
             },
             {
                 "description": "Maximum temperature 2m above ground (available starting from 2025/01/15, but only for assets with forecast_hours > 0)",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "maximum_temperature_2m_above_ground",
                 "gsd": [
                     27830
@@ -235,7 +235,7 @@
             },
             {
                 "description": "Minimum temperature 2m above ground (available starting from 2025/01/15, but only for assets with forecast_hours > 0)",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "minimum_temperature_2m_above_ground",
                 "gsd": [
                     27830

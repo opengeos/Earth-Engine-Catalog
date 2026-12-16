@@ -81,7 +81,7 @@
             "interval": [
                 [
                     "1979-01-01T13:00:00Z",
-                    "2026-12-10T12:00:00Z"
+                    "2026-12-12T12:00:00Z"
                 ]
             ]
         }
@@ -127,7 +127,7 @@
         "eo:bands": [
             {
                 "description": "Air temperature at 2 meters above the surface",
-                "gee:units": "&deg;C",
+                "gee:units": "\u00b0C",
                 "name": "temperature",
                 "gsd": [
                     13915
