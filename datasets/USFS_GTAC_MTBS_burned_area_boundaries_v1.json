@@ -165,7 +165,7 @@
                 "type": "INT"
             },
             {
-                "description": "Unique identifier for each event (21 characters). Calculated from\nsource data (ICS209, FedFire, etc.) each time an event is created\nor updated using the state, lat/long coordinates (ig_lat, ig_long).\nNote that for longitudes less than 100&deg; a leading zero is added\nto maintain 21 characters.\n",
+                "description": "Unique identifier for each event (21 characters). Calculated from\nsource data (ICS209, FedFire, etc.) each time an event is created\nor updated using the state, lat/long coordinates (ig_lat, ig_long).\nNote that for longitudes less than 100\u00b0 a leading zero is added\nto maintain 21 characters.\n",
                 "name": "Event_ID",
                 "type": "STRING"
             },

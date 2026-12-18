@@ -150,7 +150,7 @@
                 ]
             },
             {
-                "description": "Describes those inputs that had poor quality (cloudy,\nhigh aerosol, cloud shadow, or view zenith >45&deg;). Each bit\nin the field represents 1 out of 8 input surface reflectance\nfiles to the model.\n",
+                "description": "Describes those inputs that had poor quality (cloudy,\nhigh aerosol, cloud shadow, or view zenith >45\u00b0). Each bit\nin the field represents 1 out of 8 input surface reflectance\nfiles to the model.\n",
                 "gee:bitmask": {
                     "bitmask_parts": [
                         {

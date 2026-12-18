@@ -126,7 +126,7 @@
                 ]
             },
             {
-                "description": "Variance component 2 (V2)\n\n* If Mode of Inference = 1,\n  this is the uncertainty due to GEDI&apos;s sampling of the 1 km cell.\n* If Mode of Inference = 2,\n  this is uncertainty owing to the model predicting biomass using\n  wall-to-wall data, calibrated with the L4A footprint product.\n",
+                "description": "Variance component 2 (V2)\n\n* If Mode of Inference = 1,\n  this is the uncertainty due to GEDI's sampling of the 1 km cell.\n* If Mode of Inference = 2,\n  this is uncertainty owing to the model predicting biomass using\n  wall-to-wall data, calibrated with the L4A footprint product.\n",
                 "name": "V2",
                 "gsd": [
                     1000

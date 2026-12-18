@@ -2,7 +2,7 @@
     "type": "Collection",
     "id": "LANDSAT/GLS1975_MOSAIC",
     "stac_version": "1.1.0",
-    "description": "The Global Land Survey (GLS) 1975 is a\nglobal collection of imagery from the Landsat Multispectral Scanner\n(MSS).  Most scenes were acquired by Landsat 1&ndash;3 during the\nyears from 1972&ndash;1983.  A few gaps in the Landsat 1&ndash;3 data\nhave been filled with scenes acquired by Landsat 4&ndash;5 during the\nyears 1982&ndash;1987.\n\nThese data contain 4 spectral bands:\nGreen, Red, an NIR band, and a SWIR band.  In the typical false-color\npresentation the images appear red because the NIR band, displayed as\nred, highlights vegetation.\n\nAll scenes in the collection are included in this composite image.\n",
+    "description": "The Global Land Survey (GLS) 1975 is a\nglobal collection of imagery from the Landsat Multispectral Scanner\n(MSS).  Most scenes were acquired by Landsat 1\u20133 during the\nyears from 1972\u20131983.  A few gaps in the Landsat 1\u20133 data\nhave been filled with scenes acquired by Landsat 4\u20135 during the\nyears 1982\u20131987.\n\nThese data contain 4 spectral bands:\nGreen, Red, an NIR band, and a SWIR band.  In the typical false-color\npresentation the images appear red because the NIR band, displayed as\nred, highlights vegetation.\n\nAll scenes in the collection are included in this composite image.\n",
     "links": [
         {
             "rel": "root",
@@ -106,7 +106,7 @@
             {
                 "center_wavelength": 0.55,
                 "description": "Green",
-                "gee:wavelength": "0.50 - 0.60 &mu;m",
+                "gee:wavelength": "0.50 - 0.60 \u00b5m",
                 "name": "10",
                 "gsd": [
                     60
@@ -115,7 +115,7 @@
             {
                 "center_wavelength": 0.65,
                 "description": "Red",
-                "gee:wavelength": "600-700 &mu;m",
+                "gee:wavelength": "600-700 \u00b5m",
                 "name": "20",
                 "gsd": [
                     60
@@ -124,7 +124,7 @@
             {
                 "center_wavelength": 0.75,
                 "description": "Near infrared",
-                "gee:wavelength": "0.70-0.80 &mu;m",
+                "gee:wavelength": "0.70-0.80 \u00b5m",
                 "name": "30",
                 "gsd": [
                     60
@@ -133,7 +133,7 @@
             {
                 "center_wavelength": 0.95,
                 "description": "Short-wavelength infrared",
-                "gee:wavelength": "0.80-1.10 &mu;m",
+                "gee:wavelength": "0.80-1.10 \u00b5m",
                 "name": "40",
                 "gsd": [
                     60

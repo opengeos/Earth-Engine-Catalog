@@ -2,7 +2,7 @@
     "type": "Collection",
     "id": "projects/global-wetland-watch/assets/features/hand/v1",
     "stac_version": "1.1.0",
-    "description": "The Height Above Nearest Drainage (HAND) layer gives the vertical\ndistance, in meters, between each pixel and the drainage channel it flows\ninto ([Nobre et al., 2011](https://doi.org/10.1016/j.jhydrol.2011.03.051)),\nat 1 arc-second (about 30 m) resolution. Low HAND values indicate terrain\nclose in height to the drainage network, which is therefore more likely\nto be wet or flooded.\n\nHAND is derived from FABDEM V1-0 (Forest And Buildings removed Copernicus DEM;\n[Hawker et al., 2022](https://doi.org/10.1088/1748-9326/ac4d4f)),\na version of the Copernicus GLO-30 digital elevation model (DEM)\n([European Space Agency, 2022](https://doi.org/10.5270/ESA-c5d3d65)) with\nforests and buildings removed. Where FABDEM is not available, the\nCopernicus GLO-30 DEM is used directly north of 80&deg;N and around the\nantimeridian between 55&deg;N and 75&deg;N (produced using Copernicus\nWorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH\n2014-2018 provided under COPERNICUS by the European Union and ESA; all\nrights reserved), and the SRTM DEM (1 arc-second) is used in Armenia and\nAzerbaijan, where GLO-30 is not publicly available.\n\nEach image has three bands, one per drainage network: `hand_100` (small\nstreams), `hand_1000` (medium rivers) and `hand_100000` (major rivers),\nwhere each network consists of all cells with at least 100, 1,000 or\n100,000 upstream cells respectively. Smaller thresholds measure height\nabove small streams and capture fine-scale drainage features; larger\nthresholds measure height above major rivers only, giving a broader view\nof the landscape. Values are stored as integers scaled by 10: multiply by\n0.1 to obtain meters.\n\n**Possible Uses:**\n\n* **Wetland and floodplain mapping:** As a predictor of where water\n  accumulates, for wetland classification and floodplain delineation.\n* **Hydrological screening:** Identifying low-lying areas connected to\n  rivers, for flood exposure and restoration planning.\n* **Scale-dependent analysis:** Comparing drainage networks to separate\n  areas near small streams from those connected to large rivers.\n\n**Limitations:**\n\n* **FABDEM license:** This dataset is derived from FABDEM and is\n  released under the same CC BY-NC-SA 4.0 license, so it may not be\n  used for commercial purposes.\n* **Relative indicator:** HAND describes position relative to the\n  drainage network. It is not a measure of inundation depth or flood\n  frequency, and low values do not mean an area is wet (e.g. in arid\n  regions or on highly permeable soils).\n* **DEM quality:** HAND inherits errors from the input DEM, including\n  residual vegetation and building artifacts (more pronounced where\n  GLO-30 or SRTM is used without FABDEM corrections), and is less accurate in very\n  flat terrain, where small elevation errors change drainage paths.\n* **Coverage:** Global, excluding Antarctica.\n",
+    "description": "The Height Above Nearest Drainage (HAND) layer gives the vertical\ndistance, in meters, between each pixel and the drainage channel it flows\ninto ([Nobre et al., 2011](https://doi.org/10.1016/j.jhydrol.2011.03.051)),\nat 1 arc-second (about 30 m) resolution. Low HAND values indicate terrain\nclose in height to the drainage network, which is therefore more likely\nto be wet or flooded.\n\nHAND is derived from FABDEM V1-2 (Forest And Buildings removed Copernicus DEM;\n[Neal and Hawker, 2023](https://doi.org/10.5523/bris.s5hqmjcdj8yo2ibzi9b4ew3sn);\n[Hawker et al., 2022](https://doi.org/10.1088/1748-9326/ac4d4f)),\na version of the Copernicus GLO-30 digital elevation model (DEM)\n([European Space Agency, 2022](https://doi.org/10.5270/ESA-c5d3d65)) with\nforests and buildings removed. FABDEM is used with the permission of\nFathom, the rights holder, which allows this derived product to be\ndistributed under CC BY 4.0. Where FABDEM is not available, the\nCopernicus GLO-30 DEM is used directly north of 80\u00b0N and around the\nantimeridian between 55\u00b0N and 75\u00b0N (produced using Copernicus\nWorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH\n2014-2018 provided under COPERNICUS by the European Union and ESA; all\nrights reserved), and the SRTM DEM (1 arc-second) is used in Armenia and\nAzerbaijan, where GLO-30 is not publicly available.\n\nEach image has three bands, one per drainage network: `hand_100` (small\nstreams), `hand_1000` (medium rivers) and `hand_100000` (major rivers),\nwhere each network consists of all cells with at least 100, 1,000 or\n100,000 upstream cells respectively. Smaller thresholds measure height\nabove small streams and capture fine-scale drainage features; larger\nthresholds measure height above major rivers only, giving a broader view\nof the landscape. Values are stored as integers scaled by 10: multiply by\n0.1 to obtain meters.\n\n**Possible Uses:**\n\n* **Wetland and floodplain mapping:** As a predictor of where water\n  accumulates, for wetland classification and floodplain delineation.\n* **Hydrological screening:** Identifying low-lying areas connected to\n  rivers, for flood exposure and restoration planning.\n* **Scale-dependent analysis:** Comparing drainage networks to separate\n  areas near small streams from those connected to large rivers.\n\n**Limitations:**\n\n* **Relative indicator:** HAND describes position relative to the\n  drainage network. It is not a measure of inundation depth or flood\n  frequency, and low values do not mean an area is wet (e.g. in arid\n  regions or on highly permeable soils).\n* **DEM quality:** HAND inherits errors from the input DEM, including\n  residual vegetation and building artifacts (more pronounced where\n  GLO-30 or SRTM is used without FABDEM corrections), and is less accurate in very\n  flat terrain, where small elevation errors change drainage paths.\n* **Coverage:** Global, excluding Antarctica.\n",
     "links": [
         {
             "rel": "root",
@@ -48,27 +48,29 @@
         "elevation-topography",
         "surface-ground-water"
     ],
-    "gee:status": "beta",
-    "gee:terms_of_use": "This dataset is licensed under\n[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) and\nrequires the following attribution: \"Global Wetland Watch (DHI, UNEP-DHI,\nUNEP), 2026\".\n\nIt is derived from FABDEM V1-0\n([Hawker et al., 2022](https://doi.org/10.1088/1748-9326/ac4d4f)), which is\nlicensed under CC BY-NC-SA 4.0. Please credit FABDEM in any publication\nusing this dataset.\n",
+    "gee:terms_of_use": "This dataset is licensed under\n[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and requires the\nfollowing attribution: \"Global Wetland Watch (DHI, UNEP-DHI, UNEP), 2026\".\n\nIt is derived from FABDEM V1-2\n([Neal and Hawker, 2023](https://doi.org/10.5523/bris.s5hqmjcdj8yo2ibzi9b4ew3sn),\nUniversity of Bristol;\n[Hawker et al., 2022](https://doi.org/10.1088/1748-9326/ac4d4f)), used with\nthe permission of Fathom, the rights holder, which allows this derived\nproduct to be distributed under CC BY 4.0. Please also credit the\nunderlying data when using or distributing this dataset:\n\n* FABDEM V1-2 \u00a9 Fathom, used with permission.\n* Produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and\n  \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS\n  by the European Union and ESA; all rights reserved.\n\nThis dataset was produced using Copernicus WorldDEM-30 data. The\norganisations in charge of the Copernicus programme by law or by\ndelegation do not incur any liability for any use of the Copernicus\nWorldDEM-30.\n",
     "gee:type": "image_collection",
-    "gee:unusual_terms_of_use": true,
     "sci:citation": "Druce, D., Zhang, P., Kruger, G., Crane, S., Emslie-Smith, M., Heichen, A.,\nRai, A., O'Neil Fisher, M., Bondo, T. and T\u00f8ttrup, C. (2026). A global 10 m\nmap of wetland types to support implementation of the Convention on\nWetlands, the Sustainable Development Goals and the Global Biodiversity\nFramework. Preprint, Zenodo.\n[doi:10.5281/zenodo.24711986](https://doi.org/10.5281/zenodo.24711986)\n",
     "sci:publications": [
         {
             "citation": "Hawker, L., Uhe, P., Paulo, L., Sosa, J., Savage, J., Sampson, C. and\nNeal, J. (2022). A 30 m global map of elevation with forests and\nbuildings removed. Environmental Research Letters, 17, 024016.\n[doi:10.1088/1748-9326/ac4d4f](https://doi.org/10.1088/1748-9326/ac4d4f)\n",
             "doi": "10.1088/1748-9326/ac4d4f"
+        },
+        {
+            "citation": "Nobre, A. D., Cuartas, L. A., Hodnett, M., et al. (2011). Height Above\nthe Nearest Drainage \u2013 a hydrologically relevant new terrain\nmodel. Journal of Hydrology, 404(1\u20132), 13\u201329.\n[doi:10.1016/j.jhydrol.2011.03.051](https://doi.org/10.1016/j.jhydrol.2011.03.051)\n"
         }
     ],
     "version": "1",
+    "gee:status": "ready",
     "title": "Global Wetland Watch Height Above Nearest Drainage (HAND) v1",
     "extent": {
         "spatial": {
             "bbox": [
                 [
                     -180,
-                    -90,
+                    -65,
                     180,
-                    90
+                    85
                 ]
             ]
         },
@@ -81,7 +83,7 @@
             ]
         }
     },
-    "license": "CC-BY-NC-SA-4.0",
+    "license": "CC-BY-4.0",
     "keywords": [
         "dem",
         "drainage",

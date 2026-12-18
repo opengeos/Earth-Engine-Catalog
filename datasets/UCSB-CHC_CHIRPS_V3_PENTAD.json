@@ -2,7 +2,7 @@
     "type": "Collection",
     "id": "UCSB-CHC/CHIRPS/V3/PENTAD",
     "stac_version": "1.1.0",
-    "description": "The Climate Hazards Center Infrared Precipitation with Stations (CHIRPS v3)\nis a 40+ year, high-resolution quasi-global rainfall dataset. It spans\n60&deg;N to 60&deg;S and covers all longitudes, providing data from 1981 to\nnear-present. CHIRPS v3 combines satellite-based thermal infrared rainfall\nestimates with in-situ station observations to produce a 0.05&deg; gridded\nrainfall time series over land. This is version 3.0 of the dataset, for more\ninformation see [the CHC page](https://www.chc.ucsb.edu/data/chirps3).\n",
+    "description": "The Climate Hazards Center Infrared Precipitation with Stations (CHIRPS v3)\nis a 40+ year, high-resolution quasi-global rainfall dataset. It spans\n60\u00b0N to 60\u00b0S and covers all longitudes, providing data from 1981 to\nnear-present. CHIRPS v3 combines satellite-based thermal infrared rainfall\nestimates with in-situ station observations to produce a 0.05\u00b0 gridded\nrainfall time series over land. This is version 3.0 of the dataset, for more\ninformation see [the CHC page](https://www.chc.ucsb.edu/data/chirps3).\n",
     "links": [
         {
             "rel": "root",
@@ -75,7 +75,7 @@
             "interval": [
                 [
                     "1981-01-01T00:00:00Z",
-                    "2026-10-26T00:00:00Z"
+                    "2026-11-21T00:00:00Z"
                 ]
             ]
         }

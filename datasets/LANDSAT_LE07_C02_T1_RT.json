@@ -114,63 +114,63 @@
             {
                 "center_wavelength": 0.485,
                 "description": "Blue",
-                "gee:wavelength": "0.45 - 0.52 &mu;m",
+                "gee:wavelength": "0.45 - 0.52 \u00b5m",
                 "gsd": 30,
                 "name": "B1"
             },
             {
                 "center_wavelength": 0.56,
                 "description": "Green",
-                "gee:wavelength": "0.52 - 0.60 &mu;m",
+                "gee:wavelength": "0.52 - 0.60 \u00b5m",
                 "gsd": 30,
                 "name": "B2"
             },
             {
                 "center_wavelength": 0.66,
                 "description": "Red",
-                "gee:wavelength": "0.63 - 0.69 &mu;m",
+                "gee:wavelength": "0.63 - 0.69 \u00b5m",
                 "gsd": 30,
                 "name": "B3"
             },
             {
                 "center_wavelength": 0.835,
                 "description": "Near infrared",
-                "gee:wavelength": "0.77 - 0.90 &mu;m",
+                "gee:wavelength": "0.77 - 0.90 \u00b5m",
                 "gsd": 30,
                 "name": "B4"
             },
             {
                 "center_wavelength": 1.65,
                 "description": "Shortwave infrared 1",
-                "gee:wavelength": "1.55 - 1.75 &mu;m",
+                "gee:wavelength": "1.55 - 1.75 \u00b5m",
                 "gsd": 30,
                 "name": "B5"
             },
             {
                 "center_wavelength": 11.45,
                 "description": "Low-gain Thermal Infrared 1. This band has expanded dynamic range\nand lower radiometric resolution (sensitivity), with less\nsaturation at high Digital Number (DN) values. Resampled from\n60m to 30m.\n",
-                "gee:wavelength": "10.40 - 12.50 &mu;m",
+                "gee:wavelength": "10.40 - 12.50 \u00b5m",
                 "gsd": 30,
                 "name": "B6_VCID_1"
             },
             {
                 "center_wavelength": 11.45,
                 "description": "High-gain Thermal Infrared 1. This band has higher radiometric\nresolution (sensitivity), although it has a more restricted dynamic range.\nResampled from 60m to 30m.\n",
-                "gee:wavelength": "10.40 - 12.50 &mu;m",
+                "gee:wavelength": "10.40 - 12.50 \u00b5m",
                 "gsd": 30,
                 "name": "B6_VCID_2"
             },
             {
                 "center_wavelength": 2.215,
                 "description": "Shortwave infrared 2",
-                "gee:wavelength": "2.08 - 2.35 &mu;m",
+                "gee:wavelength": "2.08 - 2.35 \u00b5m",
                 "gsd": 30,
                 "name": "B7"
             },
             {
                 "center_wavelength": 0.71,
                 "description": "Panchromatic",
-                "gee:wavelength": "0.52 - 0.90 &mu;m",
+                "gee:wavelength": "0.52 - 0.90 \u00b5m",
                 "gsd": 15,
                 "name": "B8"
             },

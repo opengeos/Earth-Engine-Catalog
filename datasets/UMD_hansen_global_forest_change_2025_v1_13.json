@@ -192,7 +192,7 @@
             {
                 "center_wavelength": 0.66,
                 "description": "Landsat Red cloud-free image composite (corresponding to Landsat 5/7 \nband 3 and Landsat 8/9 band 4). Reference multispectral imagery from \nthe first available year, typically 2000.\n",
-                "gee:wavelength": "0.63-0.69&micro;m",
+                "gee:wavelength": "0.63-0.69\u00b5m",
                 "name": "first_b30",
                 "gsd": [
                     27.83
@@ -201,7 +201,7 @@
             {
                 "center_wavelength": 0.835,
                 "description": "Landsat NIR cloud-free image composite (corresponding to Landsat 5/7 \nband 4 and Landsat 8/9 band 5). Reference multispectral imagery from \nthe first available year, typically 2000.\n",
-                "gee:wavelength": "0.77-0.90&micro;m",
+                "gee:wavelength": "0.77-0.90\u00b5m",
                 "name": "first_b40",
                 "gsd": [
                     27.83
@@ -210,7 +210,7 @@
             {
                 "center_wavelength": 1.65,
                 "description": "Landsat SWIR1 cloud-free image composite (corresponding to Landsat 5/7 \nband 5 and Landsat 8/9 band 6). Reference multispectral imagery from \nthe first available year, typically 2000.\n",
-                "gee:wavelength": "1.55-1.75&micro;m",
+                "gee:wavelength": "1.55-1.75\u00b5m",
                 "name": "first_b50",
                 "gsd": [
                     27.83
@@ -219,7 +219,7 @@
             {
                 "center_wavelength": 2.22,
                 "description": "Landsat SWIR2 cloud-free image composite (corresponding to Landsat 5/7 \nband 7 and Landsat 8/9 band 7). Reference multispectral imagery from \nthe first available year, typically 2000.\n",
-                "gee:wavelength": "2.09-2.35&micro;m",
+                "gee:wavelength": "2.09-2.35\u00b5m",
                 "name": "first_b70",
                 "gsd": [
                     27.83
@@ -228,7 +228,7 @@
             {
                 "center_wavelength": 0.66,
                 "description": "Landsat Red cloud-free image composite (corresponding to Landsat 5/7 \nband 3 and Landsat 8/9 band 4). Reference multispectral imagery from \nthe last available year, typically the last year of the study period.\n",
-                "gee:wavelength": "0.63-0.69&micro;m",
+                "gee:wavelength": "0.63-0.69\u00b5m",
                 "name": "last_b30",
                 "gsd": [
                     27.83
@@ -237,7 +237,7 @@
             {
                 "center_wavelength": 0.835,
                 "description": "Landsat NIR cloud-free image composite (corresponding to Landsat 5/7 \nband 4 and Landsat 8/9 band 5). Reference multispectral imagery from \nthe last available year, typically the last year of the study period.\n",
-                "gee:wavelength": "0.77-0.90&micro;m",
+                "gee:wavelength": "0.77-0.90\u00b5m",
                 "name": "last_b40",
                 "gsd": [
                     27.83
@@ -246,7 +246,7 @@
             {
                 "center_wavelength": 1.65,
                 "description": "Landsat SWIR1 cloud-free image composite (corresponding to Landsat 5/7 \nband 5 and Landsat 8/9 band 6). Reference multispectral imagery from \nthe last available year, typically the last year of the study period.\n",
-                "gee:wavelength": "1.55-1.75&micro;m",
+                "gee:wavelength": "1.55-1.75\u00b5m",
                 "name": "last_b50",
                 "gsd": [
                     27.83
@@ -255,7 +255,7 @@
             {
                 "center_wavelength": 2.22,
                 "description": "Landsat SWIR2 cloud-free image composite (corresponding to Landsat 5/7 \nband 7 and Landsat 8/9 band 7). Reference multispectral imagery from \nthe last available year, typically the last year of the study period.\n",
-                "gee:wavelength": "2.09-2.35&micro;m",
+                "gee:wavelength": "2.09-2.35\u00b5m",
                 "name": "last_b70",
                 "gsd": [
                     27.83

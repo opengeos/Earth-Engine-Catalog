@@ -2,7 +2,7 @@
     "type": "Collection",
     "id": "projects/global-wetland-watch/assets/results/multiannual/v1",
     "stac_version": "1.1.0",
-    "description": "The multiannual wetland typology aggregates the annual wetland typology\n(`projects/global-wetland-watch/assets/results/annual/v1`) over 3-year and\n5-year windows between 2017 and 2025 at 10 m resolution. It represents the\nmaximum wetland extent and the dominant wetland type in each window: a\npixel is included if it was mapped as wetland in at least one year, and\nits class is the most frequent wetland class over those years.\n\nIn addition to the typology (`mode_class`), further bands describe model\nconfidence and how persistently each pixel was mapped as wetland over the\nwindow.\n\nEach image covers one window, identified by the `period` image property\n(e.g. `'2023-2025'`). The 3-year windows are 2017&ndash;2019,\n2020&ndash;2022 and 2023&ndash;2025; the 5-year windows are\n2017&ndash;2021, 2019&ndash;2023 and 2021&ndash;2025. Filter on `period`\nbefore mosaicking so that overlapping windows are not mixed.\n\nFull methods are described in\n[Druce et al. (2026)](https://doi.org/10.5281/zenodo.24711986).\n\nThis dataset was produced using these third-party datasets: the\nAlphaEarth Foundations Satellite Embedding dataset (\"The AlphaEarth\nFoundations Satellite Embedding\n[dataset](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL)\nis produced by Google and Google DeepMind.\"); modified Copernicus Sentinel\ndata (2017&ndash;2025); the Copernicus DEM GLO-30 water body mask\n(produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus\nDefence and Space GmbH 2014-2018 provided under COPERNICUS by the European\nUnion and ESA; all rights reserved); CORINE Land Cover 2018 (contains\nmodified Copernicus Land Monitoring Service information); and OSM Water\nLayer v2.0 (data \u00a9 OpenStreetMap contributors). The full list of datasets\nused for training labels and seed regions is given in Supplementary Table\nS1 of Druce et al. (2026).\n\n**Possible Uses:**\n\n* **Reporting under multilateral environmental agreements:** For example,\n  national wetland inventories for the Ramsar Convention, the Convention\n  on Biological Diversity and Sustainable Development Goal 6.\n* **Choosing a period:** Selecting the windows that suit a wetland type\n  or reporting cycle, with less influence from single wet or dry years.\n* **Wetland persistence:** Separating permanent wetlands from\n  intermittent ones using the frequency bands.\n\n**Limitations:**\n\n* **Maximum extent:** A single wetland year is enough for inclusion, so\n  the extent includes wetlands expressed only in wet years.\n* **Temporal aggregation:** The dominant class hides changes within a\n  window; use the annual typology for individual years.\n* **Accuracy:** Accuracy varies by wetland type.\n* **Change detection:** Differences between periods should not be\n  equated with wetland loss, and the periods compared should be chosen\n  with care. Only the 2021&ndash;2025 5-year product has been validated,\n  and errors in each map can exceed real change, so change estimates need\n  their own validation.\n* **Coastal classes:** Coastal classes depend partly on 3-year high- and\n  low-tide Sentinel-2 composites, so the 3-year periods are recommended\n  for coastal types.\n* **Regional models:** Class boundaries can show discontinuities at the\n  edges of processing regions.\n* **Ocean class:** Ocean (class 27) is not a wetland, but is kept because\n  it sets the seaward limit of the shoreline and intertidal types. As open\n  water, it has high `mean_prob` and `wetland_frequency` values. Wetland\n  pixels are those where `mode_class` is unmasked and is not 27.\n* **Probability band:** `mean_prob` is produced for all analysed pixels;\n  the mapped wetland extent is defined by the class band, not by a\n  probability threshold.\n* **Pyramiding:** `class_frequency` and `wetland_frequency` use mode\n  pyramiding: at scales coarser than 10 m, values are the most common\n  number of years.\n* **Coverage:** Global, excluding Antarctica and Greenland.\n",
+    "description": "The multiannual wetland typology aggregates the annual wetland typology\n(`projects/global-wetland-watch/assets/results/annual/v1`) over 3-year and\n5-year windows between 2017 and 2025 at 10 m resolution. It represents the\nmaximum wetland extent and the dominant wetland type in each window: a\npixel is included if it was mapped as wetland in at least one year, and\nits class is the most frequent wetland class over those years.\n\nIn addition to the typology (`mode_class`), further bands describe model\nconfidence and how persistently each pixel was mapped as wetland over the\nwindow.\n\nEach image covers one window, identified by the `period` image property\n(e.g. `'2023-2025'`). The 3-year windows are 2017\u20132019,\n2020\u20132022 and 2023\u20132025; the 5-year windows are\n2017\u20132021, 2019\u20132023 and 2021\u20132025. Filter on `period`\nbefore mosaicking so that overlapping windows are not mixed.\n\nThe underlying annual maps are produced with regionally trained random-forest classifiers\nwhose main input is the AlphaEarth Foundations annual satellite\nembeddings, complemented by tidal composites on coasts and by existing\nthematic datasets for open water. Three workflows, for coastal wetlands,\ninland wetlands and open water, each classify part of the map, and their\noutputs are combined in that order of precedence. Full methods are\ndescribed in\n[Druce et al. (2026)](https://doi.org/10.5281/zenodo.24711986).\n\nThis dataset was produced using these third-party datasets: the\nAlphaEarth Foundations Satellite Embedding dataset (\"The AlphaEarth\nFoundations Satellite Embedding\n[dataset](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL)\nis produced by Google and Google DeepMind.\"); modified Copernicus Sentinel\ndata (2017\u20132025); the Copernicus DEM GLO-30 water body mask\n(produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus\nDefence and Space GmbH 2014-2018 provided under COPERNICUS by the European\nUnion and ESA; all rights reserved); CORINE Land Cover 2018 (contains\nmodified Copernicus Land Monitoring Service information); OSM Water\nLayer v2.0 (data \u00a9 OpenStreetMap contributors); and FABDEM V1-2,\nwhich underlies the Global Wetland Watch\n[Height Above Nearest Drainage (HAND)](https://developers.google.com/earth-engine/datasets/catalog/projects_global-wetland-watch_assets_features_hand_v1)\nlayer used in the classification rules (FABDEM V1-2 \u00a9 Fathom, used\nwith permission). Seed regions for\nopen-water types were also adapted from the SWOT River Database (SWORD)\nv16 ([Altenau et al., 2023](https://doi.org/10.5281/zenodo.10013982)),\nGLAKES ([Pi et al., 2022](https://doi.org/10.5281/zenodo.7016548)), the\nGlobal Dam Watch database v1.0\n([Lehner et al., 2024](https://doi.org/10.6084/m9.figshare.25988293.v1)),\na global dataset of intermittently closed and open lakes and lagoons\n([McSweeney et al., 2017](https://doi.org/10.1016/j.geomorph.2017.04.022);\ndata from [Khojasteh, 2025](https://doi.org/10.5281/zenodo.15525709)),\nthe Tropical Pond Aquaculture and Coastal Wetlands dataset\n([Eastman et al., 2020](https://www.arcgis.com/home/item.html?id=c8920d5ccd9e4e2f91f7a537b2120a3a);\nsource: \u00a9 2014-2022 Clark Labs, accessed through Global Forest Watch)\nand a global dataset of aquaculture ponds\n([Wang et al., 2024](https://doi.org/10.5281/zenodo.5643036);\n[Wang et al., 2022](https://doi.org/10.1016/j.jag.2022.103100);\n[Zhang et al., 2023](https://doi.org/10.1016/j.jag.2023.103518)).\nThe full list of datasets used for training labels and seed regions is\ngiven in Supplementary Table S1 of Druce et al. (2026).\n\n**Possible Uses:**\n\n* **Reporting under multilateral environmental agreements:** As an initial\n  spatial baseline for national wetland inventories and reporting under\n  the Ramsar Convention, the Convention on Biological Diversity and\n  Sustainable Development Goal 6; formal national reporting requires\n  national validation and review.\n* **Choosing a period:** Selecting the windows that suit a wetland type\n  or reporting cycle, with less influence from single wet or dry years.\n* **Wetland persistence:** Separating permanent wetlands from\n  intermittent ones using the frequency bands.\n\n**Limitations:**\n\n* **Maximum extent:** A single wetland year is enough for inclusion, so\n  the extent includes wetlands expressed only in wet years.\n* **Temporal aggregation:** The dominant class hides changes within a\n  window; use the annual typology for individual years.\n* **Accuracy:** Accuracy was assessed only for the 2021\u20132025\n  5-year product, with a global reference sample. The results\n  support global reporting of wetland extent and of the four reporting\n  categories (coastal, inland palustrine, inland open water and artificial; listed per class in the `mode_class` band table). Mapped global wetland area\n  (13.39 million km\u00b2) is below the sample-based estimate\n  (14.80 \u00b1 1.77 million km\u00b2), with about 2 million km\u00b2\n  of wetland estimated as omitted (the least precise part of the\n  assessment, resting on 5 of 302 non-wetland reference points).\n  Individual types are best used to locate wetland of a given type, with\n  attention to confusion between related types: mapped areas\n  over-represent some types, such as permanent marsh, and\n  under-represent others, such as bog and fen, and the artificial\n  category is under-represented by about a third. See Druce et al.\n  (2026) for accuracies by category and type.\n* **Area estimates:** For global area figures, use the sample-based\n  estimates in Table 3 of Druce et al. (2026) rather than pixel counts,\n  which do not account for map errors. Regional and national estimates\n  are not covered by the global reference sample and need their own\n  reference data.\n* **Known errors:** Some open sea (about 0.06 million km\u00b2 in the\n  2021\u20132025 product) is mapped as coastal types or unclassified\n  water instead of Ocean, and about a third of the reference points\n  mapped as unclassified water were ocean or other non-wetland.\n  Dam-regulated natural lakes, such as Lake Victoria and Lake Baikal,\n  are mapped as Reservoir, not Lake.\n* **Mixed and small features:** Because the coastal, inland and\n  open-water workflows are combined in that order, vegetated types are\n  favoured: salt marsh can be inflated at the coastal\u2013inland\n  transition, and mixed vegetation\u2013water pixels may be mapped as\n  vegetated types such as seasonal floodplain marsh. Small and linear\n  types, such as canals and narrow rivers, are captured only in part at\n  10 m. Canals include navigation channels.\n* **Change detection:** Differences between periods should not be\n  equated with wetland loss, and the periods compared should be chosen\n  with care. Only the 2021\u20132025 5-year product has been validated,\n  and errors in each map can exceed real change, so change estimates need\n  their own validation.\n* **Coastal classes:** Coastal classes depend partly on 3-year high- and\n  low-tide Sentinel-2 composites, so the 3-year periods are recommended\n  for coastal types.\n* **Regional models:** Class boundaries can show discontinuities at the\n  edges of processing regions.\n* **Ocean class:** Ocean (class 27) is not a wetland, but is kept because\n  it sets the seaward limit of the shoreline and intertidal types. As open\n  water, it has high `mean_prob` and `wetland_frequency` values. Wetland\n  pixels are those where `mode_class` is unmasked and is not 27.\n* **Probability band:** `mean_prob` is produced for all analysed pixels;\n  the mapped wetland extent is defined by the class band, not by a\n  probability threshold.\n* **Pyramiding:** `class_frequency` and `wetland_frequency` use mode\n  pyramiding: at scales coarser than 10 m, values are the most common\n  number of years.\n* **Coverage:** Global, excluding Antarctica, Greenland and 38 other\n  territories, mostly small islands.\n",
     "links": [
         {
             "rel": "root",
@@ -48,16 +48,11 @@
         "ecosystems",
         "surface-ground-water"
     ],
-    "gee:interval": {
-        "interval": 3,
-        "type": "cadence",
-        "unit": "year"
-    },
-    "gee:status": "beta",
-    "gee:terms_of_use": "This dataset is licensed under\n[CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) and requires the\nfollowing attribution: \"Global Wetland Watch (DHI, UNEP-DHI, UNEP), 2026\".\n",
+    "gee:terms_of_use": "This dataset is licensed under\n[CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) and requires the\nfollowing attribution: \"Global Wetland Watch (DHI, UNEP-DHI, UNEP), 2026\".\n\nThis dataset was produced using Copernicus WorldDEM-30 data. The\norganisations in charge of the Copernicus programme by law or by\ndelegation do not incur any liability for any use of the Copernicus\nWorldDEM-30.\n",
     "gee:type": "image_collection",
     "sci:citation": "Druce, D., Zhang, P., Kruger, G., Crane, S., Emslie-Smith, M., Heichen, A.,\nRai, A., O'Neil Fisher, M., Bondo, T. and T\u00f8ttrup, C. (2026). A global 10 m\nmap of wetland types to support implementation of the Convention on\nWetlands, the Sustainable Development Goals and the Global Biodiversity\nFramework. Preprint, Zenodo.\n[doi:10.5281/zenodo.24711986](https://doi.org/10.5281/zenodo.24711986)\n",
     "version": "1",
+    "gee:status": "ready",
     "title": "Global Wetland Watch Multiannual Wetland Typology v1",
     "extent": {
         "spatial": {
@@ -109,96 +104,96 @@
     "summaries": {
         "eo:bands": [
             {
-                "description": "Most frequent wetland ecosystem type over the window.",
+                "description": "Most frequent wetland ecosystem type over the window. Ties are broken by the highest mean predicted probability.",
                 "gee:classes": [
                     {
                         "color": "f2d27c",
-                        "description": "Sandy shoreline (GET MT1.3 Sandy shorelines)",
+                        "description": "Sandy shoreline (Coastal; GET MT1.3 Sandy shorelines)",
                         "value": 1
                     },
                     {
                         "color": "c06b3e",
-                        "description": "Muddy shoreline (GET MT1.2 Muddy shorelines)",
+                        "description": "Muddy shoreline (Coastal; GET MT1.2 Muddy shorelines)",
                         "value": 2
                     },
                     {
                         "color": "6f6f6f",
-                        "description": "Rocky shoreline (GET MT1.1 Rocky shorelines)",
+                        "description": "Rocky shoreline (Coastal; GET MT1.1 Rocky shorelines)",
                         "value": 3
                     },
                     {
                         "color": "e6d8a8",
-                        "description": "Salt marsh (GET MFT1.3 Coastal saltmarshes and reedbeds)",
+                        "description": "Salt marsh (Coastal; GET MFT1.3 Coastal saltmarshes and reedbeds)",
                         "value": 4
                     },
                     {
                         "color": "7fa65a",
-                        "description": "Intertidal forest and shrub (GET MFT1.2 Intertidal forests and shrublands)",
+                        "description": "Intertidal forest and shrub (Coastal; GET MFT1.2 Intertidal forests and shrublands)",
                         "value": 5
                     },
                     {
                         "color": "1f5f3a",
-                        "description": "Permanent marsh (GET TF1.3 Permanent marshes)",
+                        "description": "Permanent marsh (Inland palustrine; GET TF1.3 Permanent marshes)",
                         "value": 10
                     },
                     {
                         "color": "b5cf4a",
-                        "description": "Seasonal floodplain marsh (GET TF1.4 Seasonal floodplain marshes)",
+                        "description": "Seasonal floodplain marsh (Inland palustrine; GET TF1.4 Seasonal floodplain marshes)",
                         "value": 11
                     },
                     {
                         "color": "4e7a55",
-                        "description": "Forested wetland (GET TF1.1 Tropical flooded forests and peat forests; TF1.2 Subtropical/temperate forested wetlands)",
+                        "description": "Forested wetland (Inland palustrine; GET TF1.1 Tropical flooded forests and peat forests; TF1.2 Subtropical/temperate forested wetlands; includes boreal forested wetlands and treed peatlands)",
                         "value": 12
                     },
                     {
                         "color": "f1a6a6",
-                        "description": "Aquafarm (GET M4.2 Marine aquafarms; F3.4 Freshwater aquafarms)",
+                        "description": "Aquafarm (Artificial; GET M4.2 Marine aquafarms; F3.4 Freshwater aquafarms)",
                         "value": 13
                     },
                     {
                         "color": "7a5b2e",
-                        "description": "Bog (GET TF1.6 Boreal, temperate and montane peat bogs; not restricted to boreal, temperate and montane regions)",
+                        "description": "Bog (Inland palustrine; GET TF1.6 Boreal, temperate and montane peat bogs; not restricted to boreal, temperate and montane regions)",
                         "value": 14
                     },
                     {
                         "color": "b89a5a",
-                        "description": "Fen (GET TF1.7 Boreal and temperate fens; not restricted to boreal and temperate regions, also includes other groundwater-dependent wetlands)",
+                        "description": "Fen (Inland palustrine; GET TF1.7 Boreal and temperate fens; not restricted to boreal and temperate regions, also includes other groundwater-dependent wetlands)",
                         "value": 15
                     },
                     {
                         "color": "f0d35c",
-                        "description": "Aquatic and semi-aquatic cropland (GET F3.3 Rice paddies; includes rice paddies and other aquatic and semi-aquatic crops)",
+                        "description": "Aquatic and semi-aquatic cropland (Artificial; GET F3.3 Rice paddies; includes rice paddies and other aquatic and semi-aquatic crops)",
                         "value": 16
                     },
                     {
                         "color": "3fa9a6",
-                        "description": "Reservoir (GET F3.1 Large reservoirs)",
+                        "description": "Reservoir (Artificial; GET F3.1 Large reservoirs)",
                         "value": 21
                     },
                     {
                         "color": "7fe3e6",
-                        "description": "Canal, ditch and drain (GET F3.5 Canals, ditches and drains)",
+                        "description": "Canal, ditch and drain (Artificial; GET F3.5 Canals, ditches and drains)",
                         "value": 22
                     },
                     {
                         "color": "8f63a8",
-                        "description": "Salt and soda lake (GET F2.6 Permanent salt and soda lakes; F2.7 Ephemeral salt lakes)",
+                        "description": "Salt and soda lake (Inland open water; GET F2.6 Permanent salt and soda lakes; F2.7 Ephemeral salt lakes)",
                         "value": 23
                     },
                     {
                         "color": "e8ddf0",
-                        "description": "Saltpan",
+                        "description": "Saltpan (Inland open water; within GET F2.7 Ephemeral salt lakes; not separated in the GET)",
                         "value": 24
                     },
                     {
                         "color": "5fa8d3",
-                        "description": "Lake (GET F2 Lakes)",
+                        "description": "Lake (Inland open water; GET F2 Lakes)",
                         "value": 25
                     },
                     {
                         "color": "4f66b2",
-                        "description": "Estuary and bay (GET FM1.2 Permanently open riverine estuaries and bays)",
+                        "description": "Estuary and bay (Coastal; GET FM1.2 Permanently open riverine estuaries and bays)",
                         "value": 26
                     },
                     {
@@ -208,22 +203,22 @@
                     },
                     {
                         "color": "6a8fd9",
-                        "description": "River and stream (GET F1 Rivers and streams)",
+                        "description": "River and stream (Inland open water; GET F1 Rivers and streams)",
                         "value": 28
                     },
                     {
                         "color": "c7dbf2",
-                        "description": "Floodplain (GET TF1.5 Episodic arid floodplains; not restricted to arid environments)",
+                        "description": "Floodplain (Inland palustrine; GET TF1.5 Episodic arid floodplains; not restricted to arid environments)",
                         "value": 29
                     },
                     {
                         "color": "3b86b3",
-                        "description": "Lagoon",
+                        "description": "Lagoon (Coastal; GET FM1.3 Intermittently closed and open lakes and lagoons; also includes semi-enclosed lagoons open to the sea)",
                         "value": 30
                     },
                     {
                         "color": "bdbdbd",
-                        "description": "Unclassified water (open water with no existing data to assign a type; to be addressed in a future version)",
+                        "description": "Unclassified water (Inland open water; open water with no existing data to assign a type; counts as wetland but is not one of the 21 types; to be addressed in a future version)",
                         "value": 31
                     }
                 ],
@@ -354,7 +349,7 @@
             10
         ],
         "class_frequency": {
-            "minimum": 0,
+            "minimum": 1,
             "maximum": 5
         },
         "mean_prob": {
@@ -362,7 +357,7 @@
             "maximum": 100
         },
         "wetland_frequency": {
-            "minimum": 0,
+            "minimum": 1,
             "maximum": 5
         }
     }

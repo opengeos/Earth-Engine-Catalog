@@ -149,7 +149,7 @@
                 "center_wavelength": 3.75,
                 "description": "Bidirectional surface reflectance",
                 "gee:scale": 0.0001,
-                "gee:wavelength": "3.75&micro;m",
+                "gee:wavelength": "3.75\u00b5m",
                 "name": "SREFL_CH3",
                 "gsd": [
                     5566
@@ -160,7 +160,7 @@
                 "description": "Brightness temperature",
                 "gee:scale": 0.1,
                 "gee:units": "K",
-                "gee:wavelength": "3.75&micro;m",
+                "gee:wavelength": "3.75\u00b5m",
                 "name": "BT_CH3",
                 "gsd": [
                     5566
@@ -171,7 +171,7 @@
                 "description": "Brightness temperature",
                 "gee:scale": 0.1,
                 "gee:units": "K",
-                "gee:wavelength": "11.0&micro;m",
+                "gee:wavelength": "11.0\u00b5m",
                 "name": "BT_CH4",
                 "gsd": [
                     5566
@@ -182,7 +182,7 @@
                 "description": "Brightness temperature",
                 "gee:scale": 0.1,
                 "gee:units": "K",
-                "gee:wavelength": "12.0&micro;m",
+                "gee:wavelength": "12.0\u00b5m",
                 "name": "BT_CH5",
                 "gsd": [
                     5566

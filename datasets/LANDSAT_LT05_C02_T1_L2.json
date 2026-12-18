@@ -121,7 +121,7 @@
                 "description": "Band 1 (blue) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "0.45-0.52 &mu;m",
+                "gee:wavelength": "0.45-0.52 \u00b5m",
                 "name": "SR_B1",
                 "gsd": [
                     30
@@ -132,7 +132,7 @@
                 "description": "Band 2 (green) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "0.52-0.60 &mu;m",
+                "gee:wavelength": "0.52-0.60 \u00b5m",
                 "name": "SR_B2",
                 "gsd": [
                     30
@@ -143,7 +143,7 @@
                 "description": "Band 3 (red) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "0.63-0.69 &mu;m",
+                "gee:wavelength": "0.63-0.69 \u00b5m",
                 "name": "SR_B3",
                 "gsd": [
                     30
@@ -154,7 +154,7 @@
                 "description": "Band 4 (near infrared) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "0.77-0.90 &mu;m",
+                "gee:wavelength": "0.77-0.90 \u00b5m",
                 "name": "SR_B4",
                 "gsd": [
                     30
@@ -165,7 +165,7 @@
                 "description": "Band 5 (shortwave infrared 1) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "1.55-1.75 &mu;m",
+                "gee:wavelength": "1.55-1.75 \u00b5m",
                 "name": "SR_B5",
                 "gsd": [
                     30
@@ -176,7 +176,7 @@
                 "description": "Band 7 (shortwave infrared 2) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "2.08-2.35 &mu;m",
+                "gee:wavelength": "2.08-2.35 \u00b5m",
                 "name": "SR_B7",
                 "gsd": [
                     30
@@ -238,7 +238,7 @@
                 "gee:offset": 149,
                 "gee:scale": 0.00341802,
                 "gee:units": "K",
-                "gee:wavelength": "10.40-12.50 &mu;m",
+                "gee:wavelength": "10.40-12.50 \u00b5m",
                 "name": "ST_B6",
                 "gsd": [
                     30

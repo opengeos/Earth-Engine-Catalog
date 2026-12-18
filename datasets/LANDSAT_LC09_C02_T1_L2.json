@@ -74,7 +74,7 @@
             "interval": [
                 [
                     "2021-10-31T00:00:00Z",
-                    "2026-12-14T23:13:50.211000Z"
+                    "2026-12-15T23:58:17.574000Z"
                 ]
             ]
         }
@@ -119,7 +119,7 @@
                 "description": "Band 1 (ultra blue, coastal aerosol) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "0.435-0.451 &mu;m",
+                "gee:wavelength": "0.435-0.451 \u00b5m",
                 "name": "SR_B1",
                 "gsd": [
                     30
@@ -130,7 +130,7 @@
                 "description": "Band 2 (blue) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "0.452-0.512 &mu;m",
+                "gee:wavelength": "0.452-0.512 \u00b5m",
                 "name": "SR_B2",
                 "gsd": [
                     30
@@ -141,7 +141,7 @@
                 "description": "Band 3 (green) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "0.533-0.590 &mu;m",
+                "gee:wavelength": "0.533-0.590 \u00b5m",
                 "name": "SR_B3",
                 "gsd": [
                     30
@@ -152,7 +152,7 @@
                 "description": "Band 4 (red) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "0.636-0.673 &mu;m",
+                "gee:wavelength": "0.636-0.673 \u00b5m",
                 "name": "SR_B4",
                 "gsd": [
                     30
@@ -163,7 +163,7 @@
                 "description": "Band 5 (near infrared) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "0.851-0.879 &mu;m",
+                "gee:wavelength": "0.851-0.879 \u00b5m",
                 "name": "SR_B5",
                 "gsd": [
                     30
@@ -174,7 +174,7 @@
                 "description": "Band 6 (shortwave infrared 1) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "1.566-1.651 &mu;m",
+                "gee:wavelength": "1.566-1.651 \u00b5m",
                 "name": "SR_B6",
                 "gsd": [
                     30
@@ -185,7 +185,7 @@
                 "description": "Band 7 (shortwave infrared 2) surface reflectance",
                 "gee:offset": -0.2,
                 "gee:scale": 2.75e-05,
-                "gee:wavelength": "2.107-2.294 &mu;m",
+                "gee:wavelength": "2.107-2.294 \u00b5m",
                 "name": "SR_B7",
                 "gsd": [
                     30
@@ -262,7 +262,7 @@
                 "gee:offset": 149,
                 "gee:scale": 0.00341802,
                 "gee:units": "K",
-                "gee:wavelength": "10.60-11.19 &mu;m",
+                "gee:wavelength": "10.60-11.19 \u00b5m",
                 "name": "ST_B10",
                 "gsd": [
                     30
